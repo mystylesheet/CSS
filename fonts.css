@@ -1,5 +1,5 @@
 :root {
-  /* Sans-Serif (1-412) */
+  /* Sans-Serif (1-634) */
   --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-roboto: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-open-sans: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -412,8 +412,230 @@
   --font-museo: "Museo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-museo-sans: "Museo Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mystery-quest: "Mystery Quest", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-google-sans: "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-jp: "Noto Sans JP", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-kr: "Noto Sans KR", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-tc: "Noto Sans TC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-share-tech: "Share Tech", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-smooch-sans: "Smooch Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-google-sans-flex: "Google Sans Flex", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-sc: "Noto Sans SC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-roboto-flex: "Roboto Flex", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-color-emoji: "Noto Color Emoji", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nanum-gothic: "Nanum Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-khmer: "Noto Sans Khmer", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-oxygen: "Oxygen", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-arabic: "Noto Sans Arabic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-overpass: "Overpass", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-telugu: "Noto Sans Telugu", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zen-kaku-gothic-new: "Zen Kaku Gothic New", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-thai: "Noto Sans Thai", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ramabhadra: "Ramabhadra", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-abel: "Abel", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-abeezee: "ABeeZee", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zen-maru-gothic: "Zen Maru Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-play: "Play", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-devanagari: "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tenor-sans: "Tenor Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-tamil: "Noto Sans Tamil", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-line-seed-jp: "LINE Seed JP", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sofia-sans: "Sofia Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-alata: "Alata", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-news-cycle: "News Cycle", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-kufi-arabic: "Noto Kufi Arabic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-myanmar: "Noto Sans Myanmar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-display: "Noto Sans Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-acme: "Acme", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-mono: "Noto Sans Mono", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-bengali: "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-viga: "Viga", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-biryani: "Biryani", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-antonio: "Antonio", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-philosopher: "Philosopher", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tiktok-sans: "TikTok Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-biz-udpgothic: "BIZ UDPGothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-vazirmatn: "Vazirmatn", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-yantramanav: "Yantramanav", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-advent-pro: "Advent Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-radio-canada: "Radio Canada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sofia-sans-condensed: "Sofia Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-black-han-sans: "Black Han Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jua: "Jua", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sawarabi-gothic: "Sawarabi Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-quantico: "Quantico", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-paytone-one: "Paytone One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-istok-web: "Istok Web", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-hk: "Noto Sans HK", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-quattrocento-sans: "Quattrocento Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-hebrew: "Noto Sans Hebrew", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-actor: "Actor", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-radio-canada-big: "Radio Canada Big", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-atkinson-hyperlegible-next: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pathway-gothic-one: "Pathway Gothic One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-proza-libre: "Proza Libre", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-malayalam: "Noto Sans Malayalam", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sofia-sans-extra-condensed: "Sofia Sans Extra Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-carlito: "Carlito", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-do-hyeon: "Do Hyeon", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zen-kaku-gothic-antique: "Zen Kaku Gothic Antique", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-georgian: "Noto Sans Georgian", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-symbols: "Noto Sans Symbols", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-alumni-sans: "Alumni Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-parkinsans: "Parkinsans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fahkwang: "Fahkwang", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-reem-kufi: "Reem Kufi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-georama: "Georama", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cabin-condensed: "Cabin Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-gujarati: "Noto Sans Gujarati", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-secular-one: "Secular One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-dongle: "Dongle", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-julius-sans-one: "Julius Sans One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-sinhala: "Noto Sans Sinhala", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-krona-one: "Krona One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zalando-sans-expanded: "Zalando Sans Expanded", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-palanquin: "Palanquin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-kannada: "Noto Sans Kannada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-reddit-sans-condensed: "Reddit Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ropa-sans: "Ropa Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-darker-grotesque: "Darker Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-belanosima: "Belanosima", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-biz-udgothic: "BIZ UDGothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-benchnine: "BenchNine", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sarala: "Sarala", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fustat: "Fustat", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-aclonica: "Aclonica", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rem: "REM", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pontano-sans: "Pontano Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-akshar: "Akshar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-palanquin-dark: "Palanquin Dark", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sintony: "Sintony", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-niramit: "Niramit", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-spline-sans: "Spline Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-science-gothic: "Science Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-gurmukhi: "Noto Sans Gurmukhi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-six-caps: "Six Caps", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zalando-sans: "Zalando Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sansita: "Sansita", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tomorrow: "Tomorrow", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-share: "Share", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ruda: "Ruda", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-meetei-mayek: "Noto Sans Meetei Mayek", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-aldrich: "Aldrich", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cal-sans: "Cal Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sofia-sans-semi-condensed: "Sofia Sans Semi Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ar-one-sans: "AR One Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-special-gothic-expanded-one: "Special Gothic Expanded One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pattaya: "Pattaya", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ubuntu-sans: "Ubuntu Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-k2d: "K2D", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-lao: "Noto Sans Lao", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-spinnaker: "Spinnaker", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-glory: "Glory", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kantumruy-pro: "Kantumruy Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-ethiopic: "Noto Sans Ethiopic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-oriya: "Noto Sans Oriya", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-doto: "Doto", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sunflower: "Sunflower", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-emoji: "Noto Emoji", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pathway-extreme: "Pathway Extreme", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zalando-sans-semiexpanded: "Zalando Sans SemiExpanded", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-alatsi: "Alatsi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ysabeau-office: "Ysabeau Office", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-armenian: "Noto Sans Armenian", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-athiti: "Athiti", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-yusei-magic: "Yusei Magic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-alef: "Alef", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anton-sc: "Anton SC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rosario: "Rosario", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zcool-qingke-huangyou: "ZCOOL QingKe HuangYou", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-ol-chiki: "Noto Sans Ol Chiki", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-special-gothic-condensed-one: "Special Gothic Condensed One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-marvel: "Marvel", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-b612: "B612", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-thai-looped: "Noto Sans Thai Looped", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-candal: "Candal", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-bayon: "Bayon", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-chiron-goround-tc: "Chiron GoRound TC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rocknroll-one: "RocknRoll One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zen-kurenaido: "Zen Kurenaido", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-recursive: "Recursive", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-allerta: "Allerta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nobile: "Nobile", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-telex: "Telex", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-akatab: "Akatab", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-scada: "Scada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-symbols-2: "Noto Sans Symbols 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-atkinson-hyperlegible-mono: "Atkinson Hyperlegible Mono", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nokora: "Nokora", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-shippori-antique: "Shippori Antique", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-zain: "Zain", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sulphur-point: "Sulphur Point", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cambay: "Cambay", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-voltaire: "Voltaire", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-farro: "Farro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-capriola: "Capriola", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-asta-sans: "Asta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-special-gothic: "Special Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-numans: "Numans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-huninn: "Huninn", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-padauk: "Padauk", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-stack-sans-headline: "Stack Sans Headline", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-thai-looped: "IBM Plex Sans Thai Looped", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mozilla-text: "Mozilla Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-stick-no-bills: "Stick No Bills", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-finlandica-text: "Finlandica Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-momo-signature: "Momo Signature", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sour-gummy: "Sour Gummy", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-stack-sans-text: "Stack Sans Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anta: "Anta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gayathri: "Gayathri", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-encode-sans-semi-expanded: "Encode Sans Semi Expanded", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rambla: "Rambla", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-inder: "Inder", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tenali-ramakrishna: "Tenali Ramakrishna", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-thasadith: "Thasadith", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-arya: "Arya", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-alan-sans: "Alan Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-national-park: "National Park", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sarpanch: "Sarpanch", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-math: "Noto Sans Math", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-vend-sans: "Vend Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-faculty-glyphic: "Faculty Glyphic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hedvig-letters-sans: "Hedvig Letters Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-coptic: "Noto Sans Coptic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ntr: "NTR", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-warang-citi: "Noto Sans Warang Citi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-puritan: "Puritan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-duru-sans: "Duru Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-story-script: "Story Script", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-timmana: "Timmana", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-suse: "SUSE", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gasoek-one: "Gasoek One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nata-sans: "Nata Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-agdasima: "Agdasima", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mozilla-headline: "Mozilla Headline", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ysabeau-sc: "Ysabeau SC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans-samaritan: "Noto Sans Samaritan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-siemreap: "Siemreap", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-truculenta: "Truculenta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-denk-one: "Denk One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-varta: "Varta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cairo-play: "Cairo Play", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-elms-sans: "Elms Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-convergence: "Convergence", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-wire-one: "Wire One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libertinus-sans: "Libertinus Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-music: "Noto Music", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-orienta: "Orienta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-stick: "Stick", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-estedad: "Estedad", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jaro: "Jaro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-strait: "Strait", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-bbh-hegarty: "BBH Hegarty", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-comme: "Comme", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-liter: "Liter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
-  /* Serif (413-610) */
+  /* Serif (635-923) */
   --font-merriweather: "Merriweather", Georgia, "Times New Roman", serif;
   --font-playfair-display: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-lora: "Lora", Georgia, "Times New Roman", serif;
@@ -612,8 +834,99 @@
   --font-averia-libre: "Averia Libre", Georgia, "Times New Roman", serif;
   --font-averia-sans: "Averia Sans", Georgia, "Times New Roman", serif;
   --font-azeret-serif: "Azeret Serif", Georgia, "Times New Roman", serif;
+  --font-noto-serif-jp: "Noto Serif JP", Georgia, "Times New Roman", serif;
+  --font-noto-serif-tc: "Noto Serif TC", Georgia, "Times New Roman", serif;
+  --font-noto-serif-sc: "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-ibm-plex-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --font-noto-serif-kr: "Noto Serif KR", Georgia, "Times New Roman", serif;
+  --font-nanum-myeongjo: "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+  --font-noto-naskh-arabic: "Noto Naskh Arabic", Georgia, "Times New Roman", serif;
+  --font-noto-nastaliq-urdu: "Noto Nastaliq Urdu", Georgia, "Times New Roman", serif;
+  --font-roboto-serif: "Roboto Serif", Georgia, "Times New Roman", serif;
+  --font-zen-old-mincho: "Zen Old Mincho", Georgia, "Times New Roman", serif;
+  --font-shippori-mincho-b1: "Shippori Mincho B1", Georgia, "Times New Roman", serif;
+  --font-gfs-didot: "GFS Didot", Georgia, "Times New Roman", serif;
+  --font-abhaya-libre: "Abhaya Libre", Georgia, "Times New Roman", serif;
+  --font-libre-bodoni: "Libre Bodoni", Georgia, "Times New Roman", serif;
+  --font-noto-serif-display: "Noto Serif Display", Georgia, "Times New Roman", serif;
+  --font-eczar: "Eczar", Georgia, "Times New Roman", serif;
+  --font-tiro-devanagari-hindi: "Tiro Devanagari Hindi", Georgia, "Times New Roman", serif;
+  --font-besley: "Besley", Georgia, "Times New Roman", serif;
+  --font-noto-serif-bengali: "Noto Serif Bengali", Georgia, "Times New Roman", serif;
+  --font-charis-sil: "Charis SIL", Georgia, "Times New Roman", serif;
+  --font-bevan: "Bevan", Georgia, "Times New Roman", serif;
+  --font-zen-antique: "Zen Antique", Georgia, "Times New Roman", serif;
+  --font-taviraj: "Taviraj", Georgia, "Times New Roman", serif;
+  --font-adamina: "Adamina", Georgia, "Times New Roman", serif;
+  --font-platypi: "Platypi", Georgia, "Times New Roman", serif;
+  --font-tiro-bangla: "Tiro Bangla", Georgia, "Times New Roman", serif;
+  --font-kiwi-maru: "Kiwi Maru", Georgia, "Times New Roman", serif;
+  --font-pridi: "Pridi", Georgia, "Times New Roman", serif;
+  --font-yuji-mai: "Yuji Mai", Georgia, "Times New Roman", serif;
+  --font-yrsa: "Yrsa", Georgia, "Times New Roman", serif;
+  --font-karma: "Karma", Georgia, "Times New Roman", serif;
+  --font-cutive: "Cutive", Georgia, "Times New Roman", serif;
+  --font-radley: "Radley", Georgia, "Times New Roman", serif;
+  --font-rozha-one: "Rozha One", Georgia, "Times New Roman", serif;
+  --font-noto-serif-devanagari: "Noto Serif Devanagari", Georgia, "Times New Roman", serif;
+  --font-halant: "Halant", Georgia, "Times New Roman", serif;
+  --font-yuji-syuku: "Yuji Syuku", Georgia, "Times New Roman", serif;
+  --font-biz-udpmincho: "BIZ UDPMincho", Georgia, "Times New Roman", serif;
+  --font-im-fell-english-sc: "IM Fell English SC", Georgia, "Times New Roman", serif;
+  --font-pt-serif-caption: "PT Serif Caption", Georgia, "Times New Roman", serif;
+  --font-bona-nova-sc: "Bona Nova SC", Georgia, "Times New Roman", serif;
+  --font-hina-mincho: "Hina Mincho", Georgia, "Times New Roman", serif;
+  --font-goudy-bookletter-1911: "Goudy Bookletter 1911", Georgia, "Times New Roman", serif;
+  --font-hahmlet: "Hahmlet", Georgia, "Times New Roman", serif;
+  --font-fjord-one: "Fjord One", Georgia, "Times New Roman", serif;
+  --font-ibarra-real-nova: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+  --font-noto-serif-thai: "Noto Serif Thai", Georgia, "Times New Roman", serif;
+  --font-stix-two-math: "STIX Two Math", Georgia, "Times New Roman", serif;
+  --font-libertinus-serif: "Libertinus Serif", Georgia, "Times New Roman", serif;
+  --font-gabriela: "Gabriela", Georgia, "Times New Roman", serif;
+  --font-copse: "Copse", Georgia, "Times New Roman", serif;
+  --font-imbue: "Imbue", Georgia, "Times New Roman", serif;
+  --font-song-myung: "Song Myung", Georgia, "Times New Roman", serif;
+  --font-della-respira: "Della Respira", Georgia, "Times New Roman", serif;
+  --font-hanuman: "Hanuman", Georgia, "Times New Roman", serif;
+  --font-spectral-sc: "Spectral SC", Georgia, "Times New Roman", serif;
+  --font-fanwood-text: "Fanwood Text", Georgia, "Times New Roman", serif;
+  --font-noto-serif-georgian: "Noto Serif Georgian", Georgia, "Times New Roman", serif;
+  --font-grenze: "Grenze", Georgia, "Times New Roman", serif;
+  --font-poltawski-nowy: "Poltawski Nowy", Georgia, "Times New Roman", serif;
+  --font-david-libre: "David Libre", Georgia, "Times New Roman", serif;
+  --font-fauna-one: "Fauna One", Georgia, "Times New Roman", serif;
+  --font-balthazar: "Balthazar", Georgia, "Times New Roman", serif;
+  --font-vollkorn-sc: "Vollkorn SC", Georgia, "Times New Roman", serif;
+  --font-zen-antique-soft: "Zen Antique Soft", Georgia, "Times New Roman", serif;
+  --font-coustard: "Coustard", Georgia, "Times New Roman", serif;
+  --font-noto-serif-hk: "Noto Serif HK", Georgia, "Times New Roman", serif;
+  --font-buenard: "Buenard", Georgia, "Times New Roman", serif;
+  --font-abyssinica-sil: "Abyssinica SIL", Georgia, "Times New Roman", serif;
+  --font-fenix: "Fenix", Georgia, "Times New Roman", serif;
+  --font-bona-nova: "Bona Nova", Georgia, "Times New Roman", serif;
+  --font-solway: "Solway", Georgia, "Times New Roman", serif;
+  --font-noto-serif-tamil: "Noto Serif Tamil", Georgia, "Times New Roman", serif;
+  --font-ruwudu: "Ruwudu", Georgia, "Times New Roman", serif;
+  --font-bodoni-moda-sc: "Bodoni Moda SC", Georgia, "Times New Roman", serif;
+  --font-tiro-devanagari-sanskrit: "Tiro Devanagari Sanskrit", Georgia, "Times New Roman", serif;
+  --font-cactus-classical-serif: "Cactus Classical Serif", Georgia, "Times New Roman", serif;
+  --font-noto-serif-hebrew: "Noto Serif Hebrew", Georgia, "Times New Roman", serif;
+  --font-habibi: "Habibi", Georgia, "Times New Roman", serif;
+  --font-bhutuka-expanded-one: "BhuTuka Expanded One", Georgia, "Times New Roman", serif;
+  --font-noto-serif-armenian: "Noto Serif Armenian", Georgia, "Times New Roman", serif;
+  --font-noto-serif-telugu: "Noto Serif Telugu", Georgia, "Times New Roman", serif;
+  --font-noto-serif-malayalam: "Noto Serif Malayalam", Georgia, "Times New Roman", serif;
+  --font-ancizar-serif: "Ancizar Serif", Georgia, "Times New Roman", serif;
+  --font-sumana: "Sumana", Georgia, "Times New Roman", serif;
+  --font-yuji-boku: "Yuji Boku", Georgia, "Times New Roman", serif;
+  --font-esteban: "Esteban", Georgia, "Times New Roman", serif;
+  --font-noto-serif-kannada: "Noto Serif Kannada", Georgia, "Times New Roman", serif;
+  --font-biz-udmincho: "BIZ UDMincho", Georgia, "Times New Roman", serif;
+  --font-baskervville-sc: "Baskervville SC", Georgia, "Times New Roman", serif;
+  --font-im-fell-double-pica: "IM Fell Double Pica", Georgia, "Times New Roman", serif;
 
-  /* Display (611-813) */
+  /* Display (924-1255) */
   --font-bebas-neue: "Bebas Neue", Impact, "Arial Narrow", system-ui, sans-serif;
   --font-anton: "Anton", Impact, "Arial Narrow", system-ui, sans-serif;
   --font-abril-fatface: "Abril Fatface", Impact, "Arial Narrow", system-ui, sans-serif;
@@ -817,8 +1130,137 @@
   --font-megrim-display: "Megrim Display", Impact, "Arial Narrow", system-ui, sans-serif;
   --font-meie-display: "Meie Display", Impact, "Arial Narrow", system-ui, sans-serif;
   --font-melodrama-display: "Melodrama Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-patua-one: "Patua One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-oxanium: "Oxanium", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-passion-one: "Passion One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-gabarito: "Gabarito", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-forum: "Forum", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-audiowide: "Audiowide", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-poiret-one: "Poiret One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-chelsea-market: "Chelsea Market", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unica-one: "Unica One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-goldman: "Goldman", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-funnel-display: "Funnel Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-calistoga: "Calistoga", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-grenze-gotisch: "Grenze Gotisch", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tektur: "Tektur", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-chango: "Chango", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-eater: "Eater", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-balsamiq-sans: "Balsamiq Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-caprasimo: "Caprasimo", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-big-shoulders: "Big Shoulders", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-grandstander: "Grandstander", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-aboreto: "Aboreto", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-boogaloo: "Boogaloo", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bowlby-one-sc: "Bowlby One SC", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bowlby-one: "Bowlby One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-nixie-one: "Nixie One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-barriecito: "Barriecito", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-shantell-sans: "Shantell Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-cabin-sketch: "Cabin Sketch", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-yatra-one: "Yatra One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-vina-sans: "Vina Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fredericka-the-great: "Fredericka the Great", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tilt-warp: "Tilt Warp", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-corben: "Corben", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dynapuff: "DynaPuff", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-adlam-display: "ADLaM Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bubblegum-sans: "Bubblegum Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-chonburi: "Chonburi", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rakkas: "Rakkas", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bitcount-grid-double: "Bitcount Grid Double", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sniglet: "Sniglet", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-zen-dots: "Zen Dots", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-comic-relief: "Comic Relief", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bagel-fat-one: "Bagel Fat One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-overlock: "Overlock", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-pompiere: "Pompiere", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sansita-swashed: "Sansita Swashed", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-libertinus-math: "Libertinus Math", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-love-ya-like-a-sister: "Love Ya Like A Sister", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-doodle-shadow: "Rubik Doodle Shadow", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-germania-one: "Germania One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sevillana: "Sevillana", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-flow-circular: "Flow Circular", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-cherry-bomb-one: "Cherry Bomb One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-frijole: "Frijole", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-red-rose: "Red Rose", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-ruslan-display: "Ruslan Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-phudu: "Phudu", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-gluten: "Gluten", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-croissant-one: "Croissant One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-galada: "Galada", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-happy-monkey: "Happy Monkey", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-raleway-dots: "Raleway Dots", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-modak: "Modak", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unifrakturcook: "UnifrakturCook", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-battambang: "Battambang", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-freehand: "Freehand", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fontdiner-swanky: "Fontdiner Swanky", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-oleo-script-swash-caps: "Oleo Script Swash Caps", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bellota-text: "Bellota Text", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-federant: "Federant", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tiny5: "Tiny5", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lily-script-one: "Lily Script One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-finger-paint: "Finger Paint", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-freeman: "Freeman", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-coiny: "Coiny", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-dirt: "Rubik Dirt", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mogra: "Mogra", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bitcount-single: "Bitcount Single", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-libre-barcode-39-extended-text: "Libre Barcode 39 Extended Text", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-protest-revolution: "Protest Revolution", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lacquer: "Lacquer", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-protest-strike: "Protest Strike", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-elsie: "Elsie", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bakbak-one: "Bakbak One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-supermercado-one: "Supermercado One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-new-rocker: "New Rocker", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-salsa: "Salsa", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tilt-neon: "Tilt Neon", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-darumadrop-one: "Darumadrop One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sekuya: "Sekuya", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-expletus-sans: "Expletus Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-oregano: "Oregano", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sail: "Sail", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dynalight: "Dynalight", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-slackey: "Slackey", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-viaoda-libre: "Viaoda Libre", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-henny-penny: "Henny Penny", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-cherry-cream-soda: "Cherry Cream Soda", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-protest-riot: "Protest Riot", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kavoon: "Kavoon", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-poor-story: "Poor Story", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-original-surfer: "Original Surfer", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-ranchers: "Ranchers", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-baloo-tammudu-2: "Baloo Tammudu 2", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-cherry-swash: "Cherry Swash", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unlock: "Unlock", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-boldonse: "Boldonse", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-spicy-rice: "Spicy Rice", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-codystar: "Codystar", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unkempt: "Unkempt", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-caesar-dressing: "Caesar Dressing", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-road-rage: "Road Rage", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dangrek: "Dangrek", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-ribeye: "Ribeye", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bigshot-one: "Bigshot One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tourney: "Tourney", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-nova-round: "Nova Round", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-gugi: "Gugi", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kranky: "Kranky", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-emilys-candy: "Emilys Candy", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-baumans: "Baumans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bellota: "Bellota", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bokor: "Bokor", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fasthand: "Fasthand", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-odibee-sans: "Odibee Sans", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dokdo: "Dokdo", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-tillana: "Tillana", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-freckle-face: "Freckle Face", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-spray-paint: "Rubik Spray Paint", Impact, "Arial Narrow", system-ui, sans-serif;
 
-  /* Handwriting & Script (814-967) */
+  /* Handwriting & Script (1256-1462) */
   --font-pacifico: "Pacifico", cursive, "Comic Sans MS", sans-serif;
   --font-dancing-script: "Dancing Script", cursive, "Comic Sans MS", sans-serif;
   --font-caveat: "Caveat", cursive, "Comic Sans MS", sans-serif;
@@ -973,8 +1415,61 @@
   --font-arsenal-script: "Arsenal Script", cursive, "Comic Sans MS", sans-serif;
   --font-artifika-script: "Artifika Script", cursive, "Comic Sans MS", sans-serif;
   --font-arvo-script: "Arvo Script", cursive, "Comic Sans MS", sans-serif;
+  --font-comic-neue: "Comic Neue", cursive, "Comic Sans MS", sans-serif;
+  --font-corinthia: "Corinthia", cursive, "Comic Sans MS", sans-serif;
+  --font-itim: "Itim", cursive, "Comic Sans MS", sans-serif;
+  --font-hachi-maru-pop: "Hachi Maru Pop", cursive, "Comic Sans MS", sans-serif;
+  --font-playpen-sans: "Playpen Sans", cursive, "Comic Sans MS", sans-serif;
+  --font-vujahday-script: "Vujahday Script", cursive, "Comic Sans MS", sans-serif;
+  --font-oooh-baby: "Oooh Baby", cursive, "Comic Sans MS", sans-serif;
+  --font-shadows-into-light-two: "Shadows Into Light Two", cursive, "Comic Sans MS", sans-serif;
+  --font-mali: "Mali", cursive, "Comic Sans MS", sans-serif;
+  --font-gaegu: "Gaegu", cursive, "Comic Sans MS", sans-serif;
+  --font-herr-von-muellerhoff: "Herr Von Muellerhoff", cursive, "Comic Sans MS", sans-serif;
+  --font-nanum-brush-script: "Nanum Brush Script", cursive, "Comic Sans MS", sans-serif;
+  --font-sedgwick-ave-display: "Sedgwick Ave Display", cursive, "Comic Sans MS", sans-serif;
+  --font-qwitcher-grypen: "Qwitcher Grypen", cursive, "Comic Sans MS", sans-serif;
+  --font-whisper: "Whisper", cursive, "Comic Sans MS", sans-serif;
+  --font-hurricane: "Hurricane", cursive, "Comic Sans MS", sans-serif;
+  --font-arizonia: "Arizonia", cursive, "Comic Sans MS", sans-serif;
+  --font-ephesis: "Ephesis", cursive, "Comic Sans MS", sans-serif;
+  --font-over-the-rainbow: "Over the Rainbow", cursive, "Comic Sans MS", sans-serif;
+  --font-lxgw-wenkai-tc: "LXGW WenKai TC", cursive, "Comic Sans MS", sans-serif;
+  --font-meow-script: "Meow Script", cursive, "Comic Sans MS", sans-serif;
+  --font-beth-ellen: "Beth Ellen", cursive, "Comic Sans MS", sans-serif;
+  --font-hi-melody: "Hi Melody", cursive, "Comic Sans MS", sans-serif;
+  --font-borel: "Borel", cursive, "Comic Sans MS", sans-serif;
+  --font-square-peg: "Square Peg", cursive, "Comic Sans MS", sans-serif;
+  --font-quintessential: "Quintessential", cursive, "Comic Sans MS", sans-serif;
+  --font-aguafina-script: "Aguafina Script", cursive, "Comic Sans MS", sans-serif;
+  --font-vibur: "Vibur", cursive, "Comic Sans MS", sans-serif;
+  --font-long-cang: "Long Cang", cursive, "Comic Sans MS", sans-serif;
+  --font-delicious-handrawn: "Delicious Handrawn", cursive, "Comic Sans MS", sans-serif;
+  --font-playwrite-us-trad: "Playwrite US Trad", cursive, "Comic Sans MS", sans-serif;
+  --font-yomogi: "Yomogi", cursive, "Comic Sans MS", sans-serif;
+  --font-carattere: "Carattere", cursive, "Comic Sans MS", sans-serif;
+  --font-give-you-glory: "Give You Glory", cursive, "Comic Sans MS", sans-serif;
+  --font-bilbo-swash-caps: "Bilbo Swash Caps", cursive, "Comic Sans MS", sans-serif;
+  --font-grape-nuts: "Grape Nuts", cursive, "Comic Sans MS", sans-serif;
+  --font-imperial-script: "Imperial Script", cursive, "Comic Sans MS", sans-serif;
+  --font-patrick-hand-sc: "Patrick Hand SC", cursive, "Comic Sans MS", sans-serif;
+  --font-ballet: "Ballet", cursive, "Comic Sans MS", sans-serif;
+  --font-waterfall: "Waterfall", cursive, "Comic Sans MS", sans-serif;
+  --font-fuggles: "Fuggles", cursive, "Comic Sans MS", sans-serif;
+  --font-zhi-mang-xing: "Zhi Mang Xing", cursive, "Comic Sans MS", sans-serif;
+  --font-crafty-girls: "Crafty Girls", cursive, "Comic Sans MS", sans-serif;
+  --font-sedgwick-ave: "Sedgwick Ave", cursive, "Comic Sans MS", sans-serif;
+  --font-birthstone-bounce: "Birthstone Bounce", cursive, "Comic Sans MS", sans-serif;
+  --font-delius-swash-caps: "Delius Swash Caps", cursive, "Comic Sans MS", sans-serif;
+  --font-julee: "Julee", cursive, "Comic Sans MS", sans-serif;
+  --font-edu-tas-beginner: "Edu TAS Beginner", cursive, "Comic Sans MS", sans-serif;
+  --font-eagle-lake: "Eagle Lake", cursive, "Comic Sans MS", sans-serif;
+  --font-east-sea-dokdo: "East Sea Dokdo", cursive, "Comic Sans MS", sans-serif;
+  --font-devonshire: "Devonshire", cursive, "Comic Sans MS", sans-serif;
+  --font-beau-rivage: "Beau Rivage", cursive, "Comic Sans MS", sans-serif;
+  --font-the-nautigal: "The Nautigal", cursive, "Comic Sans MS", sans-serif;
 
-  /* Monospace (968-1000) */
+  /* Monospace (1463-1500) */
   --font-jetbrains-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-fira-code: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-source-code-pro: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -1008,6 +1503,11 @@
   --font-syne-mono: "Syne Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-victor-mono: "Victor Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-xanh-mono: "Xanh Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-google-sans-code: "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-cousine: "Cousine", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-datatype: "Datatype", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-kode-mono: "Kode Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-reddit-mono: "Reddit Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
 }
 
@@ -1132,4 +1632,1391 @@
 .font-moderustic { font-family: var(--font-moderustic); }
 .font-anek-latin { font-family: var(--font-anek-latin); }
 .font-anek-devanagari { font-family: var(--font-anek-devanagari); }
-.font-anek-bangla { 
+.font-anek-bangla { font-family: var(--font-anek-bangla); }
+.font-anek-gujarati { font-family: var(--font-anek-gujarati); }
+.font-anek-kannada { font-family: var(--font-anek-kannada); }
+.font-anek-malayalam { font-family: var(--font-anek-malayalam); }
+.font-anek-odia { font-family: var(--font-anek-odia); }
+.font-anek-tamil { font-family: var(--font-anek-tamil); }
+.font-anek-telugu { font-family: var(--font-anek-telugu); }
+.font-anuphan { font-family: var(--font-anuphan); }
+.font-armata { font-family: var(--font-armata); }
+.font-atkinson-hyperlegible { font-family: var(--font-atkinson-hyperlegible); }
+.font-averia-sans-libre { font-family: var(--font-averia-sans-libre); }
+.font-bai-jamjuree { font-family: var(--font-bai-jamjuree); }
+.font-baloo-2 { font-family: var(--font-baloo-2); }
+.font-baloo-bhai-2 { font-family: var(--font-baloo-bhai-2); }
+.font-baloo-bhaijaan-2 { font-family: var(--font-baloo-bhaijaan-2); }
+.font-baloo-bhaina-2 { font-family: var(--font-baloo-bhaina-2); }
+.font-baloo-chettan-2 { font-family: var(--font-baloo-chettan-2); }
+.font-baloo-da-2 { font-family: var(--font-baloo-da-2); }
+.font-baloo-paaji-2 { font-family: var(--font-baloo-paaji-2); }
+.font-baloo-tamma-2 { font-family: var(--font-baloo-tamma-2); }
+.font-baloo-thambi-2 { font-family: var(--font-baloo-thambi-2); }
+.font-basic { font-family: var(--font-basic); }
+.font-beiruti { font-family: var(--font-beiruti); }
+.font-belleza { font-family: var(--font-belleza); }
+.font-big-shoulders-display { font-family: var(--font-big-shoulders-display); }
+.font-big-shoulders-text { font-family: var(--font-big-shoulders-text); }
+.font-biorhyme-expanded { font-family: var(--font-biorhyme-expanded); }
+.font-braah-one { font-family: var(--font-braah-one); }
+.font-brygada-1918 { font-family: var(--font-brygada-1918); }
+.font-bubbler-one { font-family: var(--font-bubbler-one); }
+.font-cairolo { font-family: var(--font-cairolo); }
+.font-cantarell { font-family: var(--font-cantarell); }
+.font-carrois-gothic { font-family: var(--font-carrois-gothic); }
+.font-carrois-gothic-sc { font-family: var(--font-carrois-gothic-sc); }
+.font-castoro-titling { font-family: var(--font-castoro-titling); }
+.font-changa { font-family: var(--font-changa); }
+.font-chau-philomene-one { font-family: var(--font-chau-philomene-one); }
+.font-chivo { font-family: var(--font-chivo); }
+.font-chivo-mono { font-family: var(--font-chivo-mono); }
+.font-coda { font-family: var(--font-coda); }
+.font-commissioner { font-family: var(--font-commissioner); }
+.font-content { font-family: var(--font-content); }
+.font-cuprum { font-family: var(--font-cuprum); }
+.font-days-one { font-family: var(--font-days-one); }
+.font-didact-gothic { font-family: var(--font-didact-gothic); }
+.font-dm-sans-opt { font-family: var(--font-dm-sans-opt); }
+.font-doppio-one { font-family: var(--font-doppio-one); }
+.font-dorsa { font-family: var(--font-dorsa); }
+.font-dosis { font-family: var(--font-dosis); }
+.font-economica { font-family: var(--font-economica); }
+.font-el-messiri { font-family: var(--font-el-messiri); }
+.font-electrolize { font-family: var(--font-electrolize); }
+.font-englebert { font-family: var(--font-englebert); }
+.font-enriqueta { font-family: var(--font-enriqueta); }
+.font-epilogue-variable { font-family: var(--font-epilogue-variable); }
+.font-esbuild-sans { font-family: var(--font-esbuild-sans); }
+.font-etna-sans { font-family: var(--font-etna-sans); }
+.font-exo { font-family: var(--font-exo); }
+.font-federo { font-family: var(--font-federo); }
+.font-fjalla-one { font-family: var(--font-fjalla-one); }
+.font-francois-one { font-family: var(--font-francois-one); }
+.font-fredoka-variable { font-family: var(--font-fredoka-variable); }
+.font-gafata { font-family: var(--font-gafata); }
+.font-galdeano { font-family: var(--font-galdeano); }
+.font-gantari { font-family: var(--font-gantari); }
+.font-gemunu-libre { font-family: var(--font-gemunu-libre); }
+.font-genos { font-family: var(--font-genos); }
+.font-gentium-book-plus { font-family: var(--font-gentium-book-plus); }
+.font-gentium-plus { font-family: var(--font-gentium-plus); }
+.font-geo { font-family: var(--font-geo); }
+.font-gfs-neohellenic { font-family: var(--font-gfs-neohellenic); }
+.font-gidugu { font-family: var(--font-gidugu); }
+.font-glegoo { font-family: var(--font-glegoo); }
+.font-gochi-sans { font-family: var(--font-gochi-sans); }
+.font-gordita { font-family: var(--font-gordita); }
+.font-gothic-a1 { font-family: var(--font-gothic-a1); }
+.font-gotu { font-family: var(--font-gotu); }
+.font-gowun-dodum { font-family: var(--font-gowun-dodum); }
+.font-gridular { font-family: var(--font-gridular); }
+.font-gudea { font-family: var(--font-gudea); }
+.font-gulzar { font-family: var(--font-gulzar); }
+.font-gupter { font-family: var(--font-gupter); }
+.font-gurajada { font-family: var(--font-gurajada); }
+.font-hammersmith-one { font-family: var(--font-hammersmith-one); }
+.font-harmattan { font-family: var(--font-harmattan); }
+.font-headland-one { font-family: var(--font-headland-one); }
+.font-hepta-slab { font-family: var(--font-hepta-slab); }
+.font-hermit { font-family: var(--font-hermit); }
+.font-hind-guntur { font-family: var(--font-hind-guntur); }
+.font-hind-madurai { font-family: var(--font-hind-madurai); }
+.font-hind-siliguri { font-family: var(--font-hind-siliguri); }
+.font-hind-vadodara { font-family: var(--font-hind-vadodara); }
+.font-homenaje { font-family: var(--font-homenaje); }
+.font-ibm-plex-sans-arabic { font-family: var(--font-ibm-plex-sans-arabic); }
+.font-ibm-plex-sans-condensed { font-family: var(--font-ibm-plex-sans-condensed); }
+.font-ibm-plex-sans-devanagari { font-family: var(--font-ibm-plex-sans-devanagari); }
+.font-ibm-plex-sans-hebrew { font-family: var(--font-ibm-plex-sans-hebrew); }
+.font-ibm-plex-sans-jp { font-family: var(--font-ibm-plex-sans-jp); }
+.font-ibm-plex-sans-kr { font-family: var(--font-ibm-plex-sans-kr); }
+.font-ibm-plex-sans-thai { font-family: var(--font-ibm-plex-sans-thai); }
+.font-imprima { font-family: var(--font-imprima); }
+.font-inclusive-sans { font-family: var(--font-inclusive-sans); }
+.font-inconsolata-variable { font-family: var(--font-inconsolata-variable); }
+.font-inter-tight { font-family: var(--font-inter-tight); }
+.font-iowan-old-style { font-family: var(--font-iowan-old-style); }
+.font-jaldi { font-family: var(--font-jaldi); }
+.font-jockey-one { font-family: var(--font-jockey-one); }
+.font-jomhuria { font-family: var(--font-jomhuria); }
+.font-jomolhari { font-family: var(--font-jomolhari); }
+.font-jura { font-family: var(--font-jura); }
+.font-kablammo { font-family: var(--font-kablammo); }
+.font-kadwa { font-family: var(--font-kadwa); }
+.font-kaisei-decol { font-family: var(--font-kaisei-decol); }
+.font-kaisei-harunoumi { font-family: var(--font-kaisei-harunoumi); }
+.font-kaisei-opti { font-family: var(--font-kaisei-opti); }
+.font-kaisei-tokumin { font-family: var(--font-kaisei-tokumin); }
+.font-kdam-thmor-pro { font-family: var(--font-kdam-thmor-pro); }
+.font-keania-sans { font-family: var(--font-keania-sans); }
+.font-khand { font-family: var(--font-khand); }
+.font-khmer { font-family: var(--font-khmer); }
+.font-khula { font-family: var(--font-khula); }
+.font-kite-one { font-family: var(--font-kite-one); }
+.font-klee-one { font-family: var(--font-klee-one); }
+.font-koho { font-family: var(--font-koho); }
+.font-kodchasan { font-family: var(--font-kodchasan); }
+.font-koh-santepheap { font-family: var(--font-koh-santepheap); }
+.font-kolker-brush { font-family: var(--font-kolker-brush); }
+.font-kosugi { font-family: var(--font-kosugi); }
+.font-kosugi-maru { font-family: var(--font-kosugi-maru); }
+.font-kotta-one { font-family: var(--font-kotta-one); }
+.font-koulen-sans { font-family: var(--font-koulen-sans); }
+.font-krub { font-family: var(--font-krub); }
+.font-kufam { font-family: var(--font-kufam); }
+.font-kulim-park { font-family: var(--font-kulim-park); }
+.font-laila { font-family: var(--font-laila); }
+.font-lakki-reddy { font-family: var(--font-lakki-reddy); }
+.font-lancelot { font-family: var(--font-lancelot); }
+.font-langar { font-family: var(--font-langar); }
+.font-larabie { font-family: var(--font-larabie); }
+.font-lateef { font-family: var(--font-lateef); }
+.font-lato-variable { font-family: var(--font-lato-variable); }
+.font-league-gothic { font-family: var(--font-league-gothic); }
+.font-league-spartan { font-family: var(--font-league-spartan); }
+.font-leckerli-sans { font-family: var(--font-leckerli-sans); }
+.font-ledger { font-family: var(--font-ledger); }
+.font-lekton-sans { font-family: var(--font-lekton-sans); }
+.font-lemon { font-family: var(--font-lemon); }
+.font-lemonada { font-family: var(--font-lemonada); }
+.font-lexend-deca-variable { font-family: var(--font-lexend-deca-variable); }
+.font-libre-barcode-128 { font-family: var(--font-libre-barcode-128); }
+.font-libre-barcode-128-text { font-family: var(--font-libre-barcode-128-text); }
+.font-libre-barcode-39 { font-family: var(--font-libre-barcode-39); }
+.font-libre-barcode-39-extended { font-family: var(--font-libre-barcode-39-extended); }
+.font-libre-barcode-39-text { font-family: var(--font-libre-barcode-39-text); }
+.font-libre-barcode-ean13-text { font-family: var(--font-libre-barcode-ean13-text); }
+.font-libre-caslon-display { font-family: var(--font-libre-caslon-display); }
+.font-libre-caslon-text { font-family: var(--font-libre-caslon-text); }
+.font-libre-franklin { font-family: var(--font-libre-franklin); }
+.font-licorice { font-family: var(--font-licorice); }
+.font-life-savers { font-family: var(--font-life-savers); }
+.font-lilita-sans { font-family: var(--font-lilita-sans); }
+.font-lily-script { font-family: var(--font-lily-script); }
+.font-limelight-sans { font-family: var(--font-limelight-sans); }
+.font-linden-sans { font-family: var(--font-linden-sans); }
+.font-linefont { font-family: var(--font-linefont); }
+.font-lisu-bosa { font-family: var(--font-lisu-bosa); }
+.font-liu-jian-mao-cao { font-family: var(--font-liu-jian-mao-cao); }
+.font-livvic { font-family: var(--font-livvic); }
+.font-lobster-sans { font-family: var(--font-lobster-sans); }
+.font-lora-variable { font-family: var(--font-lora-variable); }
+.font-loved-sans { font-family: var(--font-loved-sans); }
+.font-lovers-sans { font-family: var(--font-lovers-sans); }
+.font-lugrasimo { font-family: var(--font-lugrasimo); }
+.font-lumanosimo { font-family: var(--font-lumanosimo); }
+.font-lunasima { font-family: var(--font-lunasima); }
+.font-lusitana { font-family: var(--font-lusitana); }
+.font-luxurious-roman { font-family: var(--font-luxurious-roman); }
+.font-luxurious-script { font-family: var(--font-luxurious-script); }
+.font-m-plus-1 { font-family: var(--font-m-plus-1); }
+.font-m-plus-1-code { font-family: var(--font-m-plus-1-code); }
+.font-m-plus-1p { font-family: var(--font-m-plus-1p); }
+.font-m-plus-2 { font-family: var(--font-m-plus-2); }
+.font-m-plus-code-latin { font-family: var(--font-m-plus-code-latin); }
+.font-m-plus-rounded-1c { font-family: var(--font-m-plus-rounded-1c); }
+.font-ma-shan-zheng { font-family: var(--font-ma-shan-zheng); }
+.font-macondo-sans { font-family: var(--font-macondo-sans); }
+.font-mada { font-family: var(--font-mada); }
+.font-magra { font-family: var(--font-magra); }
+.font-maharaj { font-family: var(--font-maharaj); }
+.font-maitree { font-family: var(--font-maitree); }
+.font-major-mono { font-family: var(--font-major-mono); }
+.font-mako { font-family: var(--font-mako); }
+.font-mallanna { font-family: var(--font-mallanna); }
+.font-mandali { font-family: var(--font-mandali); }
+.font-manjari { font-family: var(--font-manjari); }
+.font-manrope-variable { font-family: var(--font-manrope-variable); }
+.font-mansalva { font-family: var(--font-mansalva); }
+.font-manuale-sans { font-family: var(--font-manuale-sans); }
+.font-marcellus-sans { font-family: var(--font-marcellus-sans); }
+.font-marhey { font-family: var(--font-marhey); }
+.font-markazi-text { font-family: var(--font-markazi-text); }
+.font-marko-sans { font-family: var(--font-marko-sans); }
+.font-marmelad { font-family: var(--font-marmelad); }
+.font-martel { font-family: var(--font-martel); }
+.font-martel-sans { font-family: var(--font-martel-sans); }
+.font-martian-mono-variable { font-family: var(--font-martian-mono-variable); }
+.font-maru-sans { font-family: var(--font-maru-sans); }
+.font-masculine { font-family: var(--font-masculine); }
+.font-mate-sans { font-family: var(--font-mate-sans); }
+.font-matemasie { font-family: var(--font-matemasie); }
+.font-matura { font-family: var(--font-matura); }
+.font-maven-sans { font-family: var(--font-maven-sans); }
+.font-mclaren { font-family: var(--font-mclaren); }
+.font-mean-fiesta { font-family: var(--font-mean-fiesta); }
+.font-meddon-sans { font-family: var(--font-meddon-sans); }
+.font-medievalsharp { font-family: var(--font-medievalsharp); }
+.font-medula-one { font-family: var(--font-medula-one); }
+.font-meera-inimai { font-family: var(--font-meera-inimai); }
+.font-megrim-sans { font-family: var(--font-megrim-sans); }
+.font-meie-script { font-family: var(--font-meie-script); }
+.font-melodrama { font-family: var(--font-melodrama); }
+.font-menbere { font-family: var(--font-menbere); }
+.font-menlo { font-family: var(--font-menlo); }
+.font-merienda-sans { font-family: var(--font-merienda-sans); }
+.font-merriweather-sans { font-family: var(--font-merriweather-sans); }
+.font-mervale-script { font-family: var(--font-mervale-script); }
+.font-metal { font-family: var(--font-metal); }
+.font-metamorphous { font-family: var(--font-metamorphous); }
+.font-metrophobic { font-family: var(--font-metrophobic); }
+.font-michroma-sans { font-family: var(--font-michroma-sans); }
+.font-micro-5 { font-family: var(--font-micro-5); }
+.font-micro-5-chartreuse { font-family: var(--font-micro-5-chartreuse); }
+.font-mikodacs { font-family: var(--font-mikodacs); }
+.font-milonga { font-family: var(--font-milonga); }
+.font-miltonian { font-family: var(--font-miltonian); }
+.font-miltonian-tattoo { font-family: var(--font-miltonian-tattoo); }
+.font-mina { font-family: var(--font-mina); }
+.font-miniver { font-family: var(--font-miniver); }
+.font-miriam-libre { font-family: var(--font-miriam-libre); }
+.font-mirza { font-family: var(--font-mirza); }
+.font-miss-fajardose { font-family: var(--font-miss-fajardose); }
+.font-mitr-sans { font-family: var(--font-mitr-sans); }
+.font-mixed { font-family: var(--font-mixed); }
+.font-mixta { font-family: var(--font-mixta); }
+.font-mochiy-pop-one { font-family: var(--font-mochiy-pop-one); }
+.font-mochiy-pop-p-one { font-family: var(--font-mochiy-pop-p-one); }
+.font-modak-sans { font-family: var(--font-modak-sans); }
+.font-modern-antiqua { font-family: var(--font-modern-antiqua); }
+.font-moderustic-variable { font-family: var(--font-moderustic-variable); }
+.font-mogena { font-family: var(--font-mogena); }
+.font-mohave { font-family: var(--font-mohave); }
+.font-mojangles { font-family: var(--font-mojangles); }
+.font-mokoto { font-family: var(--font-mokoto); }
+.font-molengo { font-family: var(--font-molengo); }
+.font-monda { font-family: var(--font-monda); }
+.font-monofett-sans { font-family: var(--font-monofett-sans); }
+.font-monomaniac-one { font-family: var(--font-monomaniac-one); }
+.font-monoton-sans { font-family: var(--font-monoton-sans); }
+.font-monsieur-la-doulaise { font-family: var(--font-monsieur-la-doulaise); }
+.font-montaga-sans { font-family: var(--font-montaga-sans); }
+.font-montagu-slab { font-family: var(--font-montagu-slab); }
+.font-montecarlo { font-family: var(--font-montecarlo); }
+.font-montez { font-family: var(--font-montez); }
+.font-montserrat-alternates { font-family: var(--font-montserrat-alternates); }
+.font-montserrat-subrayada { font-family: var(--font-montserrat-subrayada); }
+.font-moo-lah-lah { font-family: var(--font-moo-lah-lah); }
+.font-mooli-sans { font-family: var(--font-mooli-sans); }
+.font-moon-dance { font-family: var(--font-moon-dance); }
+.font-moontype { font-family: var(--font-moontype); }
+.font-mordred { font-family: var(--font-mordred); }
+.font-more-sugar { font-family: var(--font-more-sugar); }
+.font-morganite { font-family: var(--font-morganite); }
+.font-mori { font-family: var(--font-mori); }
+.font-morion { font-family: var(--font-morion); }
+.font-morning-breeze { font-family: var(--font-morning-breeze); }
+.font-morse { font-family: var(--font-morse); }
+.font-mosaic { font-family: var(--font-mosaic); }
+.font-moulpali { font-family: var(--font-moulpali); }
+.font-mountains-of-christmas { font-family: var(--font-mountains-of-christmas); }
+.font-mouse-memoirs { font-family: var(--font-mouse-memoirs); }
+.font-mr-bedfort { font-family: var(--font-mr-bedfort); }
+.font-mr-dafoe-sans { font-family: var(--font-mr-dafoe-sans); }
+.font-mrs-saint-sans { font-family: var(--font-mrs-saint-sans); }
+.font-ms-madi { font-family: var(--font-ms-madi); }
+.font-mukta-mahee { font-family: var(--font-mukta-mahee); }
+.font-mukta-malar { font-family: var(--font-mukta-malar); }
+.font-mukta-vaani { font-family: var(--font-mukta-vaani); }
+.font-mulish-variable { font-family: var(--font-mulish-variable); }
+.font-murecho { font-family: var(--font-murecho); }
+.font-museo { font-family: var(--font-museo); }
+.font-museo-sans { font-family: var(--font-museo-sans); }
+.font-mystery-quest { font-family: var(--font-mystery-quest); }
+.font-google-sans { font-family: var(--font-google-sans); }
+.font-noto-sans-jp { font-family: var(--font-noto-sans-jp); }
+.font-noto-sans-kr { font-family: var(--font-noto-sans-kr); }
+.font-noto-sans-tc { font-family: var(--font-noto-sans-tc); }
+.font-share-tech { font-family: var(--font-share-tech); }
+.font-smooch-sans { font-family: var(--font-smooch-sans); }
+.font-google-sans-flex { font-family: var(--font-google-sans-flex); }
+.font-noto-sans-sc { font-family: var(--font-noto-sans-sc); }
+.font-roboto-flex { font-family: var(--font-roboto-flex); }
+.font-noto-color-emoji { font-family: var(--font-noto-color-emoji); }
+.font-nanum-gothic { font-family: var(--font-nanum-gothic); }
+.font-noto-sans-khmer { font-family: var(--font-noto-sans-khmer); }
+.font-oxygen { font-family: var(--font-oxygen); }
+.font-noto-sans-arabic { font-family: var(--font-noto-sans-arabic); }
+.font-overpass { font-family: var(--font-overpass); }
+.font-noto-sans-telugu { font-family: var(--font-noto-sans-telugu); }
+.font-zen-kaku-gothic-new { font-family: var(--font-zen-kaku-gothic-new); }
+.font-noto-sans-thai { font-family: var(--font-noto-sans-thai); }
+.font-ramabhadra { font-family: var(--font-ramabhadra); }
+.font-abel { font-family: var(--font-abel); }
+.font-abeezee { font-family: var(--font-abeezee); }
+.font-zen-maru-gothic { font-family: var(--font-zen-maru-gothic); }
+.font-play { font-family: var(--font-play); }
+.font-noto-sans-devanagari { font-family: var(--font-noto-sans-devanagari); }
+.font-tenor-sans { font-family: var(--font-tenor-sans); }
+.font-noto-sans-tamil { font-family: var(--font-noto-sans-tamil); }
+.font-line-seed-jp { font-family: var(--font-line-seed-jp); }
+.font-sofia-sans { font-family: var(--font-sofia-sans); }
+.font-alata { font-family: var(--font-alata); }
+.font-news-cycle { font-family: var(--font-news-cycle); }
+.font-noto-kufi-arabic { font-family: var(--font-noto-kufi-arabic); }
+.font-noto-sans-myanmar { font-family: var(--font-noto-sans-myanmar); }
+.font-noto-sans-display { font-family: var(--font-noto-sans-display); }
+.font-acme { font-family: var(--font-acme); }
+.font-noto-sans-mono { font-family: var(--font-noto-sans-mono); }
+.font-noto-sans-bengali { font-family: var(--font-noto-sans-bengali); }
+.font-viga { font-family: var(--font-viga); }
+.font-biryani { font-family: var(--font-biryani); }
+.font-antonio { font-family: var(--font-antonio); }
+.font-philosopher { font-family: var(--font-philosopher); }
+.font-tiktok-sans { font-family: var(--font-tiktok-sans); }
+.font-biz-udpgothic { font-family: var(--font-biz-udpgothic); }
+.font-vazirmatn { font-family: var(--font-vazirmatn); }
+.font-yantramanav { font-family: var(--font-yantramanav); }
+.font-advent-pro { font-family: var(--font-advent-pro); }
+.font-radio-canada { font-family: var(--font-radio-canada); }
+.font-sofia-sans-condensed { font-family: var(--font-sofia-sans-condensed); }
+.font-black-han-sans { font-family: var(--font-black-han-sans); }
+.font-jua { font-family: var(--font-jua); }
+.font-sawarabi-gothic { font-family: var(--font-sawarabi-gothic); }
+.font-quantico { font-family: var(--font-quantico); }
+.font-paytone-one { font-family: var(--font-paytone-one); }
+.font-istok-web { font-family: var(--font-istok-web); }
+.font-noto-sans-hk { font-family: var(--font-noto-sans-hk); }
+.font-quattrocento-sans { font-family: var(--font-quattrocento-sans); }
+.font-noto-sans-hebrew { font-family: var(--font-noto-sans-hebrew); }
+.font-actor { font-family: var(--font-actor); }
+.font-radio-canada-big { font-family: var(--font-radio-canada-big); }
+.font-atkinson-hyperlegible-next { font-family: var(--font-atkinson-hyperlegible-next); }
+.font-pathway-gothic-one { font-family: var(--font-pathway-gothic-one); }
+.font-proza-libre { font-family: var(--font-proza-libre); }
+.font-noto-sans-malayalam { font-family: var(--font-noto-sans-malayalam); }
+.font-sofia-sans-extra-condensed { font-family: var(--font-sofia-sans-extra-condensed); }
+.font-carlito { font-family: var(--font-carlito); }
+.font-do-hyeon { font-family: var(--font-do-hyeon); }
+.font-zen-kaku-gothic-antique { font-family: var(--font-zen-kaku-gothic-antique); }
+.font-noto-sans-georgian { font-family: var(--font-noto-sans-georgian); }
+.font-noto-sans-symbols { font-family: var(--font-noto-sans-symbols); }
+.font-alumni-sans { font-family: var(--font-alumni-sans); }
+.font-parkinsans { font-family: var(--font-parkinsans); }
+.font-fahkwang { font-family: var(--font-fahkwang); }
+.font-reem-kufi { font-family: var(--font-reem-kufi); }
+.font-georama { font-family: var(--font-georama); }
+.font-cabin-condensed { font-family: var(--font-cabin-condensed); }
+.font-noto-sans-gujarati { font-family: var(--font-noto-sans-gujarati); }
+.font-secular-one { font-family: var(--font-secular-one); }
+.font-dongle { font-family: var(--font-dongle); }
+.font-julius-sans-one { font-family: var(--font-julius-sans-one); }
+.font-noto-sans-sinhala { font-family: var(--font-noto-sans-sinhala); }
+.font-krona-one { font-family: var(--font-krona-one); }
+.font-zalando-sans-expanded { font-family: var(--font-zalando-sans-expanded); }
+.font-palanquin { font-family: var(--font-palanquin); }
+.font-noto-sans-kannada { font-family: var(--font-noto-sans-kannada); }
+.font-reddit-sans-condensed { font-family: var(--font-reddit-sans-condensed); }
+.font-ropa-sans { font-family: var(--font-ropa-sans); }
+.font-darker-grotesque { font-family: var(--font-darker-grotesque); }
+.font-belanosima { font-family: var(--font-belanosima); }
+.font-biz-udgothic { font-family: var(--font-biz-udgothic); }
+.font-benchnine { font-family: var(--font-benchnine); }
+.font-sarala { font-family: var(--font-sarala); }
+.font-fustat { font-family: var(--font-fustat); }
+.font-aclonica { font-family: var(--font-aclonica); }
+.font-rem { font-family: var(--font-rem); }
+.font-pontano-sans { font-family: var(--font-pontano-sans); }
+.font-akshar { font-family: var(--font-akshar); }
+.font-palanquin-dark { font-family: var(--font-palanquin-dark); }
+.font-sintony { font-family: var(--font-sintony); }
+.font-niramit { font-family: var(--font-niramit); }
+.font-spline-sans { font-family: var(--font-spline-sans); }
+.font-science-gothic { font-family: var(--font-science-gothic); }
+.font-noto-sans-gurmukhi { font-family: var(--font-noto-sans-gurmukhi); }
+.font-six-caps { font-family: var(--font-six-caps); }
+.font-zalando-sans { font-family: var(--font-zalando-sans); }
+.font-sansita { font-family: var(--font-sansita); }
+.font-tomorrow { font-family: var(--font-tomorrow); }
+.font-share { font-family: var(--font-share); }
+.font-ruda { font-family: var(--font-ruda); }
+.font-noto-sans-meetei-mayek { font-family: var(--font-noto-sans-meetei-mayek); }
+.font-aldrich { font-family: var(--font-aldrich); }
+.font-cal-sans { font-family: var(--font-cal-sans); }
+.font-sofia-sans-semi-condensed { font-family: var(--font-sofia-sans-semi-condensed); }
+.font-ar-one-sans { font-family: var(--font-ar-one-sans); }
+.font-special-gothic-expanded-one { font-family: var(--font-special-gothic-expanded-one); }
+.font-pattaya { font-family: var(--font-pattaya); }
+.font-ubuntu-sans { font-family: var(--font-ubuntu-sans); }
+.font-k2d { font-family: var(--font-k2d); }
+.font-noto-sans-lao { font-family: var(--font-noto-sans-lao); }
+.font-spinnaker { font-family: var(--font-spinnaker); }
+.font-glory { font-family: var(--font-glory); }
+.font-kantumruy-pro { font-family: var(--font-kantumruy-pro); }
+.font-noto-sans-ethiopic { font-family: var(--font-noto-sans-ethiopic); }
+.font-noto-sans-oriya { font-family: var(--font-noto-sans-oriya); }
+.font-doto { font-family: var(--font-doto); }
+.font-sunflower { font-family: var(--font-sunflower); }
+.font-noto-emoji { font-family: var(--font-noto-emoji); }
+.font-pathway-extreme { font-family: var(--font-pathway-extreme); }
+.font-zalando-sans-semiexpanded { font-family: var(--font-zalando-sans-semiexpanded); }
+.font-alatsi { font-family: var(--font-alatsi); }
+.font-ysabeau-office { font-family: var(--font-ysabeau-office); }
+.font-noto-sans-armenian { font-family: var(--font-noto-sans-armenian); }
+.font-athiti { font-family: var(--font-athiti); }
+.font-yusei-magic { font-family: var(--font-yusei-magic); }
+.font-alef { font-family: var(--font-alef); }
+.font-anton-sc { font-family: var(--font-anton-sc); }
+.font-rosario { font-family: var(--font-rosario); }
+.font-zcool-qingke-huangyou { font-family: var(--font-zcool-qingke-huangyou); }
+.font-noto-sans-ol-chiki { font-family: var(--font-noto-sans-ol-chiki); }
+.font-special-gothic-condensed-one { font-family: var(--font-special-gothic-condensed-one); }
+.font-marvel { font-family: var(--font-marvel); }
+.font-b612 { font-family: var(--font-b612); }
+.font-noto-sans-thai-looped { font-family: var(--font-noto-sans-thai-looped); }
+.font-candal { font-family: var(--font-candal); }
+.font-bayon { font-family: var(--font-bayon); }
+.font-chiron-goround-tc { font-family: var(--font-chiron-goround-tc); }
+.font-rocknroll-one { font-family: var(--font-rocknroll-one); }
+.font-zen-kurenaido { font-family: var(--font-zen-kurenaido); }
+.font-recursive { font-family: var(--font-recursive); }
+.font-allerta { font-family: var(--font-allerta); }
+.font-nobile { font-family: var(--font-nobile); }
+.font-telex { font-family: var(--font-telex); }
+.font-akatab { font-family: var(--font-akatab); }
+.font-scada { font-family: var(--font-scada); }
+.font-noto-sans-symbols-2 { font-family: var(--font-noto-sans-symbols-2); }
+.font-atkinson-hyperlegible-mono { font-family: var(--font-atkinson-hyperlegible-mono); }
+.font-nokora { font-family: var(--font-nokora); }
+.font-shippori-antique { font-family: var(--font-shippori-antique); }
+.font-zain { font-family: var(--font-zain); }
+.font-sulphur-point { font-family: var(--font-sulphur-point); }
+.font-cambay { font-family: var(--font-cambay); }
+.font-voltaire { font-family: var(--font-voltaire); }
+.font-farro { font-family: var(--font-farro); }
+.font-capriola { font-family: var(--font-capriola); }
+.font-asta-sans { font-family: var(--font-asta-sans); }
+.font-special-gothic { font-family: var(--font-special-gothic); }
+.font-numans { font-family: var(--font-numans); }
+.font-huninn { font-family: var(--font-huninn); }
+.font-padauk { font-family: var(--font-padauk); }
+.font-stack-sans-headline { font-family: var(--font-stack-sans-headline); }
+.font-ibm-plex-sans-thai-looped { font-family: var(--font-ibm-plex-sans-thai-looped); }
+.font-mozilla-text { font-family: var(--font-mozilla-text); }
+.font-stick-no-bills { font-family: var(--font-stick-no-bills); }
+.font-finlandica-text { font-family: var(--font-finlandica-text); }
+.font-momo-signature { font-family: var(--font-momo-signature); }
+.font-sour-gummy { font-family: var(--font-sour-gummy); }
+.font-stack-sans-text { font-family: var(--font-stack-sans-text); }
+.font-anta { font-family: var(--font-anta); }
+.font-gayathri { font-family: var(--font-gayathri); }
+.font-encode-sans-semi-expanded { font-family: var(--font-encode-sans-semi-expanded); }
+.font-rambla { font-family: var(--font-rambla); }
+.font-inder { font-family: var(--font-inder); }
+.font-tenali-ramakrishna { font-family: var(--font-tenali-ramakrishna); }
+.font-thasadith { font-family: var(--font-thasadith); }
+.font-arya { font-family: var(--font-arya); }
+.font-alan-sans { font-family: var(--font-alan-sans); }
+.font-national-park { font-family: var(--font-national-park); }
+.font-sarpanch { font-family: var(--font-sarpanch); }
+.font-noto-sans-math { font-family: var(--font-noto-sans-math); }
+.font-vend-sans { font-family: var(--font-vend-sans); }
+.font-faculty-glyphic { font-family: var(--font-faculty-glyphic); }
+.font-hedvig-letters-sans { font-family: var(--font-hedvig-letters-sans); }
+.font-noto-sans-coptic { font-family: var(--font-noto-sans-coptic); }
+.font-ntr { font-family: var(--font-ntr); }
+.font-noto-sans-warang-citi { font-family: var(--font-noto-sans-warang-citi); }
+.font-puritan { font-family: var(--font-puritan); }
+.font-duru-sans { font-family: var(--font-duru-sans); }
+.font-story-script { font-family: var(--font-story-script); }
+.font-timmana { font-family: var(--font-timmana); }
+.font-suse { font-family: var(--font-suse); }
+.font-gasoek-one { font-family: var(--font-gasoek-one); }
+.font-nata-sans { font-family: var(--font-nata-sans); }
+.font-agdasima { font-family: var(--font-agdasima); }
+.font-mozilla-headline { font-family: var(--font-mozilla-headline); }
+.font-ysabeau-sc { font-family: var(--font-ysabeau-sc); }
+.font-noto-sans-samaritan { font-family: var(--font-noto-sans-samaritan); }
+.font-siemreap { font-family: var(--font-siemreap); }
+.font-truculenta { font-family: var(--font-truculenta); }
+.font-denk-one { font-family: var(--font-denk-one); }
+.font-varta { font-family: var(--font-varta); }
+.font-cairo-play { font-family: var(--font-cairo-play); }
+.font-elms-sans { font-family: var(--font-elms-sans); }
+.font-convergence { font-family: var(--font-convergence); }
+.font-wire-one { font-family: var(--font-wire-one); }
+.font-libertinus-sans { font-family: var(--font-libertinus-sans); }
+.font-noto-music { font-family: var(--font-noto-music); }
+.font-orienta { font-family: var(--font-orienta); }
+.font-stick { font-family: var(--font-stick); }
+.font-estedad { font-family: var(--font-estedad); }
+.font-jaro { font-family: var(--font-jaro); }
+.font-strait { font-family: var(--font-strait); }
+.font-bbh-hegarty { font-family: var(--font-bbh-hegarty); }
+.font-comme { font-family: var(--font-comme); }
+.font-liter { font-family: var(--font-liter); }
+
+/* Serif */
+.font-merriweather { font-family: var(--font-merriweather); }
+.font-playfair-display { font-family: var(--font-playfair-display); }
+.font-lora { font-family: var(--font-lora); }
+.font-pt-serif { font-family: var(--font-pt-serif); }
+.font-noto-serif { font-family: var(--font-noto-serif); }
+.font-libre-baskerville { font-family: var(--font-libre-baskerville); }
+.font-eb-garamond { font-family: var(--font-eb-garamond); }
+.font-cormorant-garamond { font-family: var(--font-cormorant-garamond); }
+.font-bitter { font-family: var(--font-bitter); }
+.font-crimson-text { font-family: var(--font-crimson-text); }
+.font-source-serif-4 { font-family: var(--font-source-serif-4); }
+.font-dm-serif-display { font-family: var(--font-dm-serif-display); }
+.font-arvo { font-family: var(--font-arvo); }
+.font-vollkorn { font-family: var(--font-vollkorn); }
+.font-spectral { font-family: var(--font-spectral); }
+.font-fraunces { font-family: var(--font-fraunces); }
+.font-newsreader { font-family: var(--font-newsreader); }
+.font-rokkitt { font-family: var(--font-rokkitt); }
+.font-bree-serif { font-family: var(--font-bree-serif); }
+.font-domine { font-family: var(--font-domine); }
+.font-crimson-pro { font-family: var(--font-crimson-pro); }
+.font-dm-serif-text { font-family: var(--font-dm-serif-text); }
+.font-cormorant { font-family: var(--font-cormorant); }
+.font-cormorant-infant { font-family: var(--font-cormorant-infant); }
+.font-cormorant-sc { font-family: var(--font-cormorant-sc); }
+.font-cormorant-upright { font-family: var(--font-cormorant-upright); }
+.font-cormorant-unicase { font-family: var(--font-cormorant-unicase); }
+.font-gelasio { font-family: var(--font-gelasio); }
+.font-alegreya { font-family: var(--font-alegreya); }
+.font-alegreya-sc { font-family: var(--font-alegreya-sc); }
+.font-bodoni-moda { font-family: var(--font-bodoni-moda); }
+.font-cardo { font-family: var(--font-cardo); }
+.font-castoro { font-family: var(--font-castoro); }
+.font-caudex { font-family: var(--font-caudex); }
+.font-cinzel-decorative { font-family: var(--font-cinzel-decorative); }
+.font-crete-round { font-family: var(--font-crete-round); }
+.font-faustina { font-family: var(--font-faustina); }
+.font-frank-ruhl-libre { font-family: var(--font-frank-ruhl-libre); }
+.font-gideon-roman { font-family: var(--font-gideon-roman); }
+.font-gilda-display { font-family: var(--font-gilda-display); }
+.font-gloock { font-family: var(--font-gloock); }
+.font-gowun-batang { font-family: var(--font-gowun-batang); }
+.font-graduate { font-family: var(--font-graduate); }
+.font-hedvig-letters-serif { font-family: var(--font-hedvig-letters-serif); }
+.font-im-fell-dw-pica { font-family: var(--font-im-fell-dw-pica); }
+.font-im-fell-english { font-family: var(--font-im-fell-english); }
+.font-inknut-antiqua { font-family: var(--font-inknut-antiqua); }
+.font-inria-serif { font-family: var(--font-inria-serif); }
+.font-instrument-serif { font-family: var(--font-instrument-serif); }
+.font-italiana { font-family: var(--font-italiana); }
+.font-jacques-francois { font-family: var(--font-jacques-francois); }
+.font-joan { font-family: var(--font-joan); }
+.font-josefin-slab { font-family: var(--font-josefin-slab); }
+.font-judson { font-family: var(--font-judson); }
+.font-junge { font-family: var(--font-junge); }
+.font-kamaron { font-family: var(--font-kamaron); }
+.font-kameron { font-family: var(--font-kameron); }
+.font-kreon { font-family: var(--font-kreon); }
+.font-kurale { font-family: var(--font-kurale); }
+.font-linden-hill { font-family: var(--font-linden-hill); }
+.font-literata { font-family: var(--font-literata); }
+.font-lustria { font-family: var(--font-lustria); }
+.font-maiden-orange { font-family: var(--font-maiden-orange); }
+.font-manuale { font-family: var(--font-manuale); }
+.font-marcellus { font-family: var(--font-marcellus); }
+.font-marcellus-sc { font-family: var(--font-marcellus-sc); }
+.font-marko-one { font-family: var(--font-marko-one); }
+.font-mate { font-family: var(--font-mate); }
+.font-mate-sc { font-family: var(--font-mate-sc); }
+.font-montaga { font-family: var(--font-montaga); }
+.font-museomoderno { font-family: var(--font-museomoderno); }
+.font-neuton { font-family: var(--font-neuton); }
+.font-noticia-text { font-family: var(--font-noticia-text); }
+.font-old-standard-tt { font-family: var(--font-old-standard-tt); }
+.font-oranienbaum { font-family: var(--font-oranienbaum); }
+.font-oleo-script { font-family: var(--font-oleo-script); }
+.font-ovo { font-family: var(--font-ovo); }
+.font-peddana { font-family: var(--font-peddana); }
+.font-petrona { font-family: var(--font-petrona); }
+.font-piazzolla { font-family: var(--font-piazzolla); }
+.font-playfair { font-family: var(--font-playfair); }
+.font-playfair-display-sc { font-family: var(--font-playfair-display-sc); }
+.font-podkova { font-family: var(--font-podkova); }
+.font-poly { font-family: var(--font-poly); }
+.font-pragati-narrow { font-family: var(--font-pragati-narrow); }
+.font-prata { font-family: var(--font-prata); }
+.font-prociono { font-family: var(--font-prociono); }
+.font-quando { font-family: var(--font-quando); }
+.font-quattrocento { font-family: var(--font-quattrocento); }
+.font-ramaraja { font-family: var(--font-ramaraja); }
+.font-redressed { font-family: var(--font-redressed); }
+.font-rasa { font-family: var(--font-rasa); }
+.font-roboto-slab { font-family: var(--font-roboto-slab); }
+.font-rosarivo { font-family: var(--font-rosarivo); }
+.font-rufina { font-family: var(--font-rufina); }
+.font-sanchez { font-family: var(--font-sanchez); }
+.font-sawarabi-mincho { font-family: var(--font-sawarabi-mincho); }
+.font-scheherazade-new { font-family: var(--font-scheherazade-new); }
+.font-scope-one { font-family: var(--font-scope-one); }
+.font-shippori-mincho { font-family: var(--font-shippori-mincho); }
+.font-slabo-13px { font-family: var(--font-slabo-13px); }
+.font-slabo-27px { font-family: var(--font-slabo-27px); }
+.font-sorts-mill-goudy { font-family: var(--font-sorts-mill-goudy); }
+.font-stix-two-text { font-family: var(--font-stix-two-text); }
+.font-stoke { font-family: var(--font-stoke); }
+.font-suez-one { font-family: var(--font-suez-one); }
+.font-suranna { font-family: var(--font-suranna); }
+.font-suravaram { font-family: var(--font-suravaram); }
+.font-tienne { font-family: var(--font-tienne); }
+.font-tinos { font-family: var(--font-tinos); }
+.font-trirong { font-family: var(--font-trirong); }
+.font-trocchi { font-family: var(--font-trocchi); }
+.font-trykker { font-family: var(--font-trykker); }
+.font-ultra { font-family: var(--font-ultra); }
+.font-unna { font-family: var(--font-unna); }
+.font-vesper-libre { font-family: var(--font-vesper-libre); }
+.font-vidaloka { font-family: var(--font-vidaloka); }
+.font-volkhov { font-family: var(--font-volkhov); }
+.font-yeseva-one { font-family: var(--font-yeseva-one); }
+.font-young-serif { font-family: var(--font-young-serif); }
+.font-zcool-xiaowei { font-family: var(--font-zcool-xiaowei); }
+.font-zilla-slab { font-family: var(--font-zilla-slab); }
+.font-zilla-slab-highlight { font-family: var(--font-zilla-slab-highlight); }
+.font-amiri { font-family: var(--font-amiri); }
+.font-andada-pro { font-family: var(--font-andada-pro); }
+.font-antic-didone { font-family: var(--font-antic-didone); }
+.font-antic-slab { font-family: var(--font-antic-slab); }
+.font-artifika { font-family: var(--font-artifika); }
+.font-averia-serif-libre { font-family: var(--font-averia-serif-libre); }
+.font-baskervville { font-family: var(--font-baskervville); }
+.font-bellefair { font-family: var(--font-bellefair); }
+.font-belgrano { font-family: var(--font-belgrano); }
+.font-bentham { font-family: var(--font-bentham); }
+.font-biorhyme { font-family: var(--font-biorhyme); }
+.font-brawler { font-family: var(--font-brawler); }
+.font-caladea { font-family: var(--font-caladea); }
+.font-cambo { font-family: var(--font-cambo); }
+.font-cantata-one { font-family: var(--font-cantata-one); }
+.font-kalnia { font-family: var(--font-kalnia); }
+.font-kalnia-glaze { font-family: var(--font-kalnia-glaze); }
+.font-alegreya-sans { font-family: var(--font-alegreya-sans); }
+.font-alegreya-sans-sc { font-family: var(--font-alegreya-sans-sc); }
+.font-aleo { font-family: var(--font-aleo); }
+.font-alice { font-family: var(--font-alice); }
+.font-alike { font-family: var(--font-alike); }
+.font-alike-angular { font-family: var(--font-alike-angular); }
+.font-almendra { font-family: var(--font-almendra); }
+.font-almendra-display { font-family: var(--font-almendra-display); }
+.font-almendra-sc { font-family: var(--font-almendra-sc); }
+.font-amarante { font-family: var(--font-amarante); }
+.font-amaranth { font-family: var(--font-amaranth); }
+.font-amethysta { font-family: var(--font-amethysta); }
+.font-amiko { font-family: var(--font-amiko); }
+.font-amiri-quran { font-family: var(--font-amiri-quran); }
+.font-amita { font-family: var(--font-amita); }
+.font-anaheim { font-family: var(--font-anaheim); }
+.font-andika { font-family: var(--font-andika); }
+.font-angkor { font-family: var(--font-angkor); }
+.font-annapurna-sil { font-family: var(--font-annapurna-sil); }
+.font-annie-use-your-telescope { font-family: var(--font-annie-use-your-telescope); }
+.font-anonymous-serif { font-family: var(--font-anonymous-serif); }
+.font-antic { font-family: var(--font-antic); }
+.font-anton-serif { font-family: var(--font-anton-serif); }
+.font-anybody { font-family: var(--font-anybody); }
+.font-aoboshi-one { font-family: var(--font-aoboshi-one); }
+.font-arapey { font-family: var(--font-arapey); }
+.font-arbutus { font-family: var(--font-arbutus); }
+.font-arbutus-slab { font-family: var(--font-arbutus-slab); }
+.font-architects-serif { font-family: var(--font-architects-serif); }
+.font-archivo-serif { font-family: var(--font-archivo-serif); }
+.font-are-you-serious { font-family: var(--font-are-you-serious); }
+.font-aref-ruqaa { font-family: var(--font-aref-ruqaa); }
+.font-aref-ruqaa-ink { font-family: var(--font-aref-ruqaa-ink); }
+.font-arima { font-family: var(--font-arima); }
+.font-arimo { font-family: var(--font-arimo); }
+.font-armata-serif { font-family: var(--font-armata-serif); }
+.font-arsenal { font-family: var(--font-arsenal); }
+.font-arsenal-sc { font-family: var(--font-arsenal-sc); }
+.font-artifika-serif { font-family: var(--font-artifika-serif); }
+.font-arvo-serif { font-family: var(--font-arvo-serif); }
+.font-asap-serif { font-family: var(--font-asap-serif); }
+.font-asar { font-family: var(--font-asar); }
+.font-asset { font-family: var(--font-asset); }
+.font-assistant-serif { font-family: var(--font-assistant-serif); }
+.font-astloch { font-family: var(--font-astloch); }
+.font-asul { font-family: var(--font-asul); }
+.font-athiti-serif { font-family: var(--font-athiti-serif); }
+.font-atma { font-family: var(--font-atma); }
+.font-atomic-age { font-family: var(--font-atomic-age); }
+.font-aubrey { font-family: var(--font-aubrey); }
+.font-audiowide-serif { font-family: var(--font-audiowide-serif); }
+.font-autour-one { font-family: var(--font-autour-one); }
+.font-average { font-family: var(--font-average); }
+.font-average-sans { font-family: var(--font-average-sans); }
+.font-averia-gruesa-libre { font-family: var(--font-averia-gruesa-libre); }
+.font-averia-libre { font-family: var(--font-averia-libre); }
+.font-averia-sans { font-family: var(--font-averia-sans); }
+.font-azeret-serif { font-family: var(--font-azeret-serif); }
+.font-noto-serif-jp { font-family: var(--font-noto-serif-jp); }
+.font-noto-serif-tc { font-family: var(--font-noto-serif-tc); }
+.font-noto-serif-sc { font-family: var(--font-noto-serif-sc); }
+.font-ibm-plex-serif { font-family: var(--font-ibm-plex-serif); }
+.font-noto-serif-kr { font-family: var(--font-noto-serif-kr); }
+.font-nanum-myeongjo { font-family: var(--font-nanum-myeongjo); }
+.font-noto-naskh-arabic { font-family: var(--font-noto-naskh-arabic); }
+.font-noto-nastaliq-urdu { font-family: var(--font-noto-nastaliq-urdu); }
+.font-roboto-serif { font-family: var(--font-roboto-serif); }
+.font-zen-old-mincho { font-family: var(--font-zen-old-mincho); }
+.font-shippori-mincho-b1 { font-family: var(--font-shippori-mincho-b1); }
+.font-gfs-didot { font-family: var(--font-gfs-didot); }
+.font-abhaya-libre { font-family: var(--font-abhaya-libre); }
+.font-libre-bodoni { font-family: var(--font-libre-bodoni); }
+.font-noto-serif-display { font-family: var(--font-noto-serif-display); }
+.font-eczar { font-family: var(--font-eczar); }
+.font-tiro-devanagari-hindi { font-family: var(--font-tiro-devanagari-hindi); }
+.font-besley { font-family: var(--font-besley); }
+.font-noto-serif-bengali { font-family: var(--font-noto-serif-bengali); }
+.font-charis-sil { font-family: var(--font-charis-sil); }
+.font-bevan { font-family: var(--font-bevan); }
+.font-zen-antique { font-family: var(--font-zen-antique); }
+.font-taviraj { font-family: var(--font-taviraj); }
+.font-adamina { font-family: var(--font-adamina); }
+.font-platypi { font-family: var(--font-platypi); }
+.font-tiro-bangla { font-family: var(--font-tiro-bangla); }
+.font-kiwi-maru { font-family: var(--font-kiwi-maru); }
+.font-pridi { font-family: var(--font-pridi); }
+.font-yuji-mai { font-family: var(--font-yuji-mai); }
+.font-yrsa { font-family: var(--font-yrsa); }
+.font-karma { font-family: var(--font-karma); }
+.font-cutive { font-family: var(--font-cutive); }
+.font-radley { font-family: var(--font-radley); }
+.font-rozha-one { font-family: var(--font-rozha-one); }
+.font-noto-serif-devanagari { font-family: var(--font-noto-serif-devanagari); }
+.font-halant { font-family: var(--font-halant); }
+.font-yuji-syuku { font-family: var(--font-yuji-syuku); }
+.font-biz-udpmincho { font-family: var(--font-biz-udpmincho); }
+.font-im-fell-english-sc { font-family: var(--font-im-fell-english-sc); }
+.font-pt-serif-caption { font-family: var(--font-pt-serif-caption); }
+.font-bona-nova-sc { font-family: var(--font-bona-nova-sc); }
+.font-hina-mincho { font-family: var(--font-hina-mincho); }
+.font-goudy-bookletter-1911 { font-family: var(--font-goudy-bookletter-1911); }
+.font-hahmlet { font-family: var(--font-hahmlet); }
+.font-fjord-one { font-family: var(--font-fjord-one); }
+.font-ibarra-real-nova { font-family: var(--font-ibarra-real-nova); }
+.font-noto-serif-thai { font-family: var(--font-noto-serif-thai); }
+.font-stix-two-math { font-family: var(--font-stix-two-math); }
+.font-libertinus-serif { font-family: var(--font-libertinus-serif); }
+.font-gabriela { font-family: var(--font-gabriela); }
+.font-copse { font-family: var(--font-copse); }
+.font-imbue { font-family: var(--font-imbue); }
+.font-song-myung { font-family: var(--font-song-myung); }
+.font-della-respira { font-family: var(--font-della-respira); }
+.font-hanuman { font-family: var(--font-hanuman); }
+.font-spectral-sc { font-family: var(--font-spectral-sc); }
+.font-fanwood-text { font-family: var(--font-fanwood-text); }
+.font-noto-serif-georgian { font-family: var(--font-noto-serif-georgian); }
+.font-grenze { font-family: var(--font-grenze); }
+.font-poltawski-nowy { font-family: var(--font-poltawski-nowy); }
+.font-david-libre { font-family: var(--font-david-libre); }
+.font-fauna-one { font-family: var(--font-fauna-one); }
+.font-balthazar { font-family: var(--font-balthazar); }
+.font-vollkorn-sc { font-family: var(--font-vollkorn-sc); }
+.font-zen-antique-soft { font-family: var(--font-zen-antique-soft); }
+.font-coustard { font-family: var(--font-coustard); }
+.font-noto-serif-hk { font-family: var(--font-noto-serif-hk); }
+.font-buenard { font-family: var(--font-buenard); }
+.font-abyssinica-sil { font-family: var(--font-abyssinica-sil); }
+.font-fenix { font-family: var(--font-fenix); }
+.font-bona-nova { font-family: var(--font-bona-nova); }
+.font-solway { font-family: var(--font-solway); }
+.font-noto-serif-tamil { font-family: var(--font-noto-serif-tamil); }
+.font-ruwudu { font-family: var(--font-ruwudu); }
+.font-bodoni-moda-sc { font-family: var(--font-bodoni-moda-sc); }
+.font-tiro-devanagari-sanskrit { font-family: var(--font-tiro-devanagari-sanskrit); }
+.font-cactus-classical-serif { font-family: var(--font-cactus-classical-serif); }
+.font-noto-serif-hebrew { font-family: var(--font-noto-serif-hebrew); }
+.font-habibi { font-family: var(--font-habibi); }
+.font-bhutuka-expanded-one { font-family: var(--font-bhutuka-expanded-one); }
+.font-noto-serif-armenian { font-family: var(--font-noto-serif-armenian); }
+.font-noto-serif-telugu { font-family: var(--font-noto-serif-telugu); }
+.font-noto-serif-malayalam { font-family: var(--font-noto-serif-malayalam); }
+.font-ancizar-serif { font-family: var(--font-ancizar-serif); }
+.font-sumana { font-family: var(--font-sumana); }
+.font-yuji-boku { font-family: var(--font-yuji-boku); }
+.font-esteban { font-family: var(--font-esteban); }
+.font-noto-serif-kannada { font-family: var(--font-noto-serif-kannada); }
+.font-biz-udmincho { font-family: var(--font-biz-udmincho); }
+.font-baskervville-sc { font-family: var(--font-baskervville-sc); }
+.font-im-fell-double-pica { font-family: var(--font-im-fell-double-pica); }
+
+/* Display */
+.font-bebas-neue { font-family: var(--font-bebas-neue); }
+.font-anton { font-family: var(--font-anton); }
+.font-abril-fatface { font-family: var(--font-abril-fatface); }
+.font-alfa-slab-one { font-family: var(--font-alfa-slab-one); }
+.font-lobster { font-family: var(--font-lobster); }
+.font-righteous { font-family: var(--font-righteous); }
+.font-fredoka { font-family: var(--font-fredoka); }
+.font-comfortaa { font-family: var(--font-comfortaa); }
+.font-lilita-one { font-family: var(--font-lilita-one); }
+.font-bangers { font-family: var(--font-bangers); }
+.font-permanent-marker { font-family: var(--font-permanent-marker); }
+.font-cinzel { font-family: var(--font-cinzel); }
+.font-titan-one { font-family: var(--font-titan-one); }
+.font-press-start-2p { font-family: var(--font-press-start-2p); }
+.font-monoton { font-family: var(--font-monoton); }
+.font-luckiest-guy { font-family: var(--font-luckiest-guy); }
+.font-orbitron { font-family: var(--font-orbitron); }
+.font-space-grotesk { font-family: var(--font-space-grotesk); }
+.font-syne { font-family: var(--font-syne); }
+.font-unbounded { font-family: var(--font-unbounded); }
+.font-archivo-black { font-family: var(--font-archivo-black); }
+.font-black-ops-one { font-family: var(--font-black-ops-one); }
+.font-bungee { font-family: var(--font-bungee); }
+.font-bungee-inline { font-family: var(--font-bungee-inline); }
+.font-bungee-outline { font-family: var(--font-bungee-outline); }
+.font-bungee-shade { font-family: var(--font-bungee-shade); }
+.font-bungee-spice { font-family: var(--font-bungee-spice); }
+.font-carter-one { font-family: var(--font-carter-one); }
+.font-changa-one { font-family: var(--font-changa-one); }
+.font-chewy { font-family: var(--font-chewy); }
+.font-chicle { font-family: var(--font-chicle); }
+.font-concert-one { font-family: var(--font-concert-one); }
+.font-contrail-one { font-family: var(--font-contrail-one); }
+.font-creepster { font-family: var(--font-creepster); }
+.font-dela-gothic-one { font-family: var(--font-dela-gothic-one); }
+.font-diplomata { font-family: var(--font-diplomata); }
+.font-dotgothic16 { font-family: var(--font-dotgothic16); }
+.font-emblema-one { font-family: var(--font-emblema-one); }
+.font-erica-one { font-family: var(--font-erica-one); }
+.font-faster-one { font-family: var(--font-faster-one); }
+.font-fascinate { font-family: var(--font-fascinate); }
+.font-flamenco { font-family: var(--font-flamenco); }
+.font-fugaz-one { font-family: var(--font-fugaz-one); }
+.font-goblin-one { font-family: var(--font-goblin-one); }
+.font-gravitas-one { font-family: var(--font-gravitas-one); }
+.font-gruppo { font-family: var(--font-gruppo); }
+.font-hanalei { font-family: var(--font-hanalei); }
+.font-holtwood-one-sc { font-family: var(--font-holtwood-one-sc); }
+.font-honk { font-family: var(--font-honk); }
+.font-iceberg { font-family: var(--font-iceberg); }
+.font-iceland { font-family: var(--font-iceland); }
+.font-irish-grover { font-family: var(--font-irish-grover); }
+.font-jolly-lodger { font-family: var(--font-jolly-lodger); }
+.font-kelly-slab { font-family: var(--font-kelly-slab); }
+.font-keania-one { font-family: var(--font-keania-one); }
+.font-knewave { font-family: var(--font-knewave); }
+.font-koulen { font-family: var(--font-koulen); }
+.font-lalezar { font-family: var(--font-lalezar); }
+.font-limelight { font-family: var(--font-limelight); }
+.font-lobster-two { font-family: var(--font-lobster-two); }
+.font-londrina-solid { font-family: var(--font-londrina-solid); }
+.font-londrina-outline { font-family: var(--font-londrina-outline); }
+.font-macondo { font-family: var(--font-macondo); }
+.font-major-mono-display { font-family: var(--font-major-mono-display); }
+.font-megrim { font-family: var(--font-megrim); }
+.font-metal-mania { font-family: var(--font-metal-mania); }
+.font-michroma { font-family: var(--font-michroma); }
+.font-monofett { font-family: var(--font-monofett); }
+.font-moul { font-family: var(--font-moul); }
+.font-nabla { font-family: var(--font-nabla); }
+.font-nosifer { font-family: var(--font-nosifer); }
+.font-nova-square { font-family: var(--font-nova-square); }
+.font-oi { font-family: var(--font-oi); }
+.font-orelega-one { font-family: var(--font-orelega-one); }
+.font-peralta { font-family: var(--font-peralta); }
+.font-piedra { font-family: var(--font-piedra); }
+.font-pirata-one { font-family: var(--font-pirata-one); }
+.font-plaster { font-family: var(--font-plaster); }
+.font-poetsen-one { font-family: var(--font-poetsen-one); }
+.font-poller-one { font-family: var(--font-poller-one); }
+.font-potta-one { font-family: var(--font-potta-one); }
+.font-prosto-one { font-family: var(--font-prosto-one); }
+.font-racing-sans-one { font-family: var(--font-racing-sans-one); }
+.font-rammetto-one { font-family: var(--font-rammetto-one); }
+.font-rampart-one { font-family: var(--font-rampart-one); }
+.font-reggae-one { font-family: var(--font-reggae-one); }
+.font-rowdies { font-family: var(--font-rowdies); }
+.font-rubik-bubbles { font-family: var(--font-rubik-bubbles); }
+.font-rubik-glitch { font-family: var(--font-rubik-glitch); }
+.font-rubik-mono-one { font-family: var(--font-rubik-mono-one); }
+.font-rubik-moonrocks { font-family: var(--font-rubik-moonrocks); }
+.font-rubik-puddles { font-family: var(--font-rubik-puddles); }
+.font-russo-one { font-family: var(--font-russo-one); }
+.font-rye { font-family: var(--font-rye); }
+.font-sancreek { font-family: var(--font-sancreek); }
+.font-sarina { font-family: var(--font-sarina); }
+.font-seymour-one { font-family: var(--font-seymour-one); }
+.font-shojumaru { font-family: var(--font-shojumaru); }
+.font-shrikhand { font-family: var(--font-shrikhand); }
+.font-sigmar-one { font-family: var(--font-sigmar-one); }
+.font-silkscreen { font-family: var(--font-silkscreen); }
+.font-skranji { font-family: var(--font-skranji); }
+.font-smokum { font-family: var(--font-smokum); }
+.font-sonsie-one { font-family: var(--font-sonsie-one); }
+.font-special-elite { font-family: var(--font-special-elite); }
+.font-squada-one { font-family: var(--font-squada-one); }
+.font-staatliches { font-family: var(--font-staatliches); }
+.font-stalinist-one { font-family: var(--font-stalinist-one); }
+.font-stardos-stencil { font-family: var(--font-stardos-stencil); }
+.font-syncopate { font-family: var(--font-syncopate); }
+.font-trade-winds { font-family: var(--font-trade-winds); }
+.font-train-one { font-family: var(--font-train-one); }
+.font-turret-road { font-family: var(--font-turret-road); }
+.font-uncial-antiqua { font-family: var(--font-uncial-antiqua); }
+.font-unifrakturmaguntia { font-family: var(--font-unifrakturmaguntia); }
+.font-vampiro-one { font-family: var(--font-vampiro-one); }
+.font-vast-shadow { font-family: var(--font-vast-shadow); }
+.font-vt323 { font-family: var(--font-vt323); }
+.font-wallpoet { font-family: var(--font-wallpoet); }
+.font-wendy-one { font-family: var(--font-wendy-one); }
+.font-zcool-kuaile { font-family: var(--font-zcool-kuaile); }
+.font-jersey-10 { font-family: var(--font-jersey-10); }
+.font-jersey-15 { font-family: var(--font-jersey-15); }
+.font-jersey-20 { font-family: var(--font-jersey-20); }
+.font-jersey-25 { font-family: var(--font-jersey-25); }
+.font-jacquard-12 { font-family: var(--font-jacquard-12); }
+.font-jacquard-24 { font-family: var(--font-jacquard-24); }
+.font-kablammo-display { font-family: var(--font-kablammo-display); }
+.font-karantina { font-family: var(--font-karantina); }
+.font-kenia { font-family: var(--font-kenia); }
+.font-knewave-display { font-family: var(--font-knewave-display); }
+.font-koulen-display { font-family: var(--font-koulen-display); }
+.font-krungthep { font-family: var(--font-krungthep); }
+.font-kumar-one { font-family: var(--font-kumar-one); }
+.font-kumar-one-outline { font-family: var(--font-kumar-one-outline); }
+.font-kumbh-display { font-family: var(--font-kumbh-display); }
+.font-lalezar-display { font-family: var(--font-lalezar-display); }
+.font-lancelot-display { font-family: var(--font-lancelot-display); }
+.font-langar-display { font-family: var(--font-langar-display); }
+.font-lao-muang-don { font-family: var(--font-lao-muang-don); }
+.font-lao-muang-khong { font-family: var(--font-lao-muang-khong); }
+.font-lao-sans-pro { font-family: var(--font-lao-sans-pro); }
+.font-lato-display { font-family: var(--font-lato-display); }
+.font-lavishly-yours { font-family: var(--font-lavishly-yours); }
+.font-league-display { font-family: var(--font-league-display); }
+.font-leckerli-display { font-family: var(--font-leckerli-display); }
+.font-ledger-display { font-family: var(--font-ledger-display); }
+.font-lekton-display { font-family: var(--font-lekton-display); }
+.font-lemon-display { font-family: var(--font-lemon-display); }
+.font-lemonada-display { font-family: var(--font-lemonada-display); }
+.font-lexend-display { font-family: var(--font-lexend-display); }
+.font-libre-display { font-family: var(--font-libre-display); }
+.font-life-display { font-family: var(--font-life-display); }
+.font-lilita-display { font-family: var(--font-lilita-display); }
+.font-lily-display { font-family: var(--font-lily-display); }
+.font-limelight-display { font-family: var(--font-limelight-display); }
+.font-linden-display { font-family: var(--font-linden-display); }
+.font-linefont-display { font-family: var(--font-linefont-display); }
+.font-lisu-display { font-family: var(--font-lisu-display); }
+.font-liu-display { font-family: var(--font-liu-display); }
+.font-livvic-display { font-family: var(--font-livvic-display); }
+.font-lobster-display { font-family: var(--font-lobster-display); }
+.font-lora-display { font-family: var(--font-lora-display); }
+.font-loved-display { font-family: var(--font-loved-display); }
+.font-lovers-display { font-family: var(--font-lovers-display); }
+.font-lugrasimo-display { font-family: var(--font-lugrasimo-display); }
+.font-lumanosimo-display { font-family: var(--font-lumanosimo-display); }
+.font-lunasima-display { font-family: var(--font-lunasima-display); }
+.font-lusitana-display { font-family: var(--font-lusitana-display); }
+.font-luxurious-display { font-family: var(--font-luxurious-display); }
+.font-m-plus-display { font-family: var(--font-m-plus-display); }
+.font-ma-shan-display { font-family: var(--font-ma-shan-display); }
+.font-macondo-display { font-family: var(--font-macondo-display); }
+.font-mada-display { font-family: var(--font-mada-display); }
+.font-magra-display { font-family: var(--font-magra-display); }
+.font-maharaj-display { font-family: var(--font-maharaj-display); }
+.font-maitree-display { font-family: var(--font-maitree-display); }
+.font-mako-display { font-family: var(--font-mako-display); }
+.font-mallanna-display { font-family: var(--font-mallanna-display); }
+.font-mandali-display { font-family: var(--font-mandali-display); }
+.font-manjari-display { font-family: var(--font-manjari-display); }
+.font-manrope-display { font-family: var(--font-manrope-display); }
+.font-mansalva-display { font-family: var(--font-mansalva-display); }
+.font-manuale-display { font-family: var(--font-manuale-display); }
+.font-marcellus-display { font-family: var(--font-marcellus-display); }
+.font-marhey-display { font-family: var(--font-marhey-display); }
+.font-markazi-display { font-family: var(--font-markazi-display); }
+.font-marko-display { font-family: var(--font-marko-display); }
+.font-marmelad-display { font-family: var(--font-marmelad-display); }
+.font-martel-display { font-family: var(--font-martel-display); }
+.font-martian-display { font-family: var(--font-martian-display); }
+.font-maru-display { font-family: var(--font-maru-display); }
+.font-masculine-display { font-family: var(--font-masculine-display); }
+.font-mate-display { font-family: var(--font-mate-display); }
+.font-matemasie-display { font-family: var(--font-matemasie-display); }
+.font-maven-display { font-family: var(--font-maven-display); }
+.font-mclaren-display { font-family: var(--font-mclaren-display); }
+.font-medieval-display { font-family: var(--font-medieval-display); }
+.font-medula-display { font-family: var(--font-medula-display); }
+.font-meera-display { font-family: var(--font-meera-display); }
+.font-megrim-display { font-family: var(--font-megrim-display); }
+.font-meie-display { font-family: var(--font-meie-display); }
+.font-melodrama-display { font-family: var(--font-melodrama-display); }
+.font-patua-one { font-family: var(--font-patua-one); }
+.font-oxanium { font-family: var(--font-oxanium); }
+.font-passion-one { font-family: var(--font-passion-one); }
+.font-gabarito { font-family: var(--font-gabarito); }
+.font-forum { font-family: var(--font-forum); }
+.font-audiowide { font-family: var(--font-audiowide); }
+.font-poiret-one { font-family: var(--font-poiret-one); }
+.font-chelsea-market { font-family: var(--font-chelsea-market); }
+.font-unica-one { font-family: var(--font-unica-one); }
+.font-goldman { font-family: var(--font-goldman); }
+.font-funnel-display { font-family: var(--font-funnel-display); }
+.font-calistoga { font-family: var(--font-calistoga); }
+.font-grenze-gotisch { font-family: var(--font-grenze-gotisch); }
+.font-tektur { font-family: var(--font-tektur); }
+.font-chango { font-family: var(--font-chango); }
+.font-eater { font-family: var(--font-eater); }
+.font-balsamiq-sans { font-family: var(--font-balsamiq-sans); }
+.font-caprasimo { font-family: var(--font-caprasimo); }
+.font-big-shoulders { font-family: var(--font-big-shoulders); }
+.font-grandstander { font-family: var(--font-grandstander); }
+.font-aboreto { font-family: var(--font-aboreto); }
+.font-boogaloo { font-family: var(--font-boogaloo); }
+.font-bowlby-one-sc { font-family: var(--font-bowlby-one-sc); }
+.font-bowlby-one { font-family: var(--font-bowlby-one); }
+.font-nixie-one { font-family: var(--font-nixie-one); }
+.font-barriecito { font-family: var(--font-barriecito); }
+.font-shantell-sans { font-family: var(--font-shantell-sans); }
+.font-cabin-sketch { font-family: var(--font-cabin-sketch); }
+.font-yatra-one { font-family: var(--font-yatra-one); }
+.font-vina-sans { font-family: var(--font-vina-sans); }
+.font-fredericka-the-great { font-family: var(--font-fredericka-the-great); }
+.font-tilt-warp { font-family: var(--font-tilt-warp); }
+.font-corben { font-family: var(--font-corben); }
+.font-dynapuff { font-family: var(--font-dynapuff); }
+.font-adlam-display { font-family: var(--font-adlam-display); }
+.font-bubblegum-sans { font-family: var(--font-bubblegum-sans); }
+.font-chonburi { font-family: var(--font-chonburi); }
+.font-rakkas { font-family: var(--font-rakkas); }
+.font-bitcount-grid-double { font-family: var(--font-bitcount-grid-double); }
+.font-sniglet { font-family: var(--font-sniglet); }
+.font-zen-dots { font-family: var(--font-zen-dots); }
+.font-comic-relief { font-family: var(--font-comic-relief); }
+.font-bagel-fat-one { font-family: var(--font-bagel-fat-one); }
+.font-overlock { font-family: var(--font-overlock); }
+.font-pompiere { font-family: var(--font-pompiere); }
+.font-sansita-swashed { font-family: var(--font-sansita-swashed); }
+.font-libertinus-math { font-family: var(--font-libertinus-math); }
+.font-love-ya-like-a-sister { font-family: var(--font-love-ya-like-a-sister); }
+.font-rubik-doodle-shadow { font-family: var(--font-rubik-doodle-shadow); }
+.font-germania-one { font-family: var(--font-germania-one); }
+.font-sevillana { font-family: var(--font-sevillana); }
+.font-flow-circular { font-family: var(--font-flow-circular); }
+.font-cherry-bomb-one { font-family: var(--font-cherry-bomb-one); }
+.font-frijole { font-family: var(--font-frijole); }
+.font-red-rose { font-family: var(--font-red-rose); }
+.font-ruslan-display { font-family: var(--font-ruslan-display); }
+.font-phudu { font-family: var(--font-phudu); }
+.font-gluten { font-family: var(--font-gluten); }
+.font-croissant-one { font-family: var(--font-croissant-one); }
+.font-galada { font-family: var(--font-galada); }
+.font-happy-monkey { font-family: var(--font-happy-monkey); }
+.font-raleway-dots { font-family: var(--font-raleway-dots); }
+.font-modak { font-family: var(--font-modak); }
+.font-unifrakturcook { font-family: var(--font-unifrakturcook); }
+.font-battambang { font-family: var(--font-battambang); }
+.font-freehand { font-family: var(--font-freehand); }
+.font-fontdiner-swanky { font-family: var(--font-fontdiner-swanky); }
+.font-oleo-script-swash-caps { font-family: var(--font-oleo-script-swash-caps); }
+.font-bellota-text { font-family: var(--font-bellota-text); }
+.font-federant { font-family: var(--font-federant); }
+.font-tiny5 { font-family: var(--font-tiny5); }
+.font-lily-script-one { font-family: var(--font-lily-script-one); }
+.font-finger-paint { font-family: var(--font-finger-paint); }
+.font-freeman { font-family: var(--font-freeman); }
+.font-coiny { font-family: var(--font-coiny); }
+.font-rubik-dirt { font-family: var(--font-rubik-dirt); }
+.font-mogra { font-family: var(--font-mogra); }
+.font-bitcount-single { font-family: var(--font-bitcount-single); }
+.font-libre-barcode-39-extended-text { font-family: var(--font-libre-barcode-39-extended-text); }
+.font-protest-revolution { font-family: var(--font-protest-revolution); }
+.font-lacquer { font-family: var(--font-lacquer); }
+.font-protest-strike { font-family: var(--font-protest-strike); }
+.font-elsie { font-family: var(--font-elsie); }
+.font-bakbak-one { font-family: var(--font-bakbak-one); }
+.font-supermercado-one { font-family: var(--font-supermercado-one); }
+.font-new-rocker { font-family: var(--font-new-rocker); }
+.font-salsa { font-family: var(--font-salsa); }
+.font-tilt-neon { font-family: var(--font-tilt-neon); }
+.font-darumadrop-one { font-family: var(--font-darumadrop-one); }
+.font-sekuya { font-family: var(--font-sekuya); }
+.font-expletus-sans { font-family: var(--font-expletus-sans); }
+.font-oregano { font-family: var(--font-oregano); }
+.font-sail { font-family: var(--font-sail); }
+.font-dynalight { font-family: var(--font-dynalight); }
+.font-slackey { font-family: var(--font-slackey); }
+.font-viaoda-libre { font-family: var(--font-viaoda-libre); }
+.font-henny-penny { font-family: var(--font-henny-penny); }
+.font-cherry-cream-soda { font-family: var(--font-cherry-cream-soda); }
+.font-protest-riot { font-family: var(--font-protest-riot); }
+.font-kavoon { font-family: var(--font-kavoon); }
+.font-poor-story { font-family: var(--font-poor-story); }
+.font-original-surfer { font-family: var(--font-original-surfer); }
+.font-ranchers { font-family: var(--font-ranchers); }
+.font-baloo-tammudu-2 { font-family: var(--font-baloo-tammudu-2); }
+.font-cherry-swash { font-family: var(--font-cherry-swash); }
+.font-unlock { font-family: var(--font-unlock); }
+.font-boldonse { font-family: var(--font-boldonse); }
+.font-spicy-rice { font-family: var(--font-spicy-rice); }
+.font-codystar { font-family: var(--font-codystar); }
+.font-unkempt { font-family: var(--font-unkempt); }
+.font-caesar-dressing { font-family: var(--font-caesar-dressing); }
+.font-road-rage { font-family: var(--font-road-rage); }
+.font-dangrek { font-family: var(--font-dangrek); }
+.font-ribeye { font-family: var(--font-ribeye); }
+.font-bigshot-one { font-family: var(--font-bigshot-one); }
+.font-tourney { font-family: var(--font-tourney); }
+.font-nova-round { font-family: var(--font-nova-round); }
+.font-gugi { font-family: var(--font-gugi); }
+.font-kranky { font-family: var(--font-kranky); }
+.font-emilys-candy { font-family: var(--font-emilys-candy); }
+.font-baumans { font-family: var(--font-baumans); }
+.font-bellota { font-family: var(--font-bellota); }
+.font-bokor { font-family: var(--font-bokor); }
+.font-fasthand { font-family: var(--font-fasthand); }
+.font-odibee-sans { font-family: var(--font-odibee-sans); }
+.font-dokdo { font-family: var(--font-dokdo); }
+.font-tillana { font-family: var(--font-tillana); }
+.font-freckle-face { font-family: var(--font-freckle-face); }
+.font-rubik-spray-paint { font-family: var(--font-rubik-spray-paint); }
+
+/* Handwriting & Script */
+.font-pacifico { font-family: var(--font-pacifico); }
+.font-dancing-script { font-family: var(--font-dancing-script); }
+.font-caveat { font-family: var(--font-caveat); }
+.font-shadows-into-light { font-family: var(--font-shadows-into-light); }
+.font-indie-flower { font-family: var(--font-indie-flower); }
+.font-satisfy { font-family: var(--font-satisfy); }
+.font-great-vibes { font-family: var(--font-great-vibes); }
+.font-sacramento { font-family: var(--font-sacramento); }
+.font-amatic-sc { font-family: var(--font-amatic-sc); }
+.font-patrick-hand { font-family: var(--font-patrick-hand); }
+.font-kalam { font-family: var(--font-kalam); }
+.font-courgette { font-family: var(--font-courgette); }
+.font-cookie { font-family: var(--font-cookie); }
+.font-alex-brush { font-family: var(--font-alex-brush); }
+.font-yellowtail { font-family: var(--font-yellowtail); }
+.font-allura { font-family: var(--font-allura); }
+.font-architects-daughter { font-family: var(--font-architects-daughter); }
+.font-bad-script { font-family: var(--font-bad-script); }
+.font-berkshire-swash { font-family: var(--font-berkshire-swash); }
+.font-bilbo { font-family: var(--font-bilbo); }
+.font-birthstone { font-family: var(--font-birthstone); }
+.font-bonheur-royale { font-family: var(--font-bonheur-royale); }
+.font-butterfly-kids { font-family: var(--font-butterfly-kids); }
+.font-calligraffitti { font-family: var(--font-calligraffitti); }
+.font-caveat-brush { font-family: var(--font-caveat-brush); }
+.font-cedarville-cursive { font-family: var(--font-cedarville-cursive); }
+.font-charm { font-family: var(--font-charm); }
+.font-charmonman { font-family: var(--font-charmonman); }
+.font-chilanka { font-family: var(--font-chilanka); }
+.font-clicker-script { font-family: var(--font-clicker-script); }
+.font-coming-soon { font-family: var(--font-coming-soon); }
+.font-covered-by-your-grace { font-family: var(--font-covered-by-your-grace); }
+.font-damion { font-family: var(--font-damion); }
+.font-dawning-of-a-new-day { font-family: var(--font-dawning-of-a-new-day); }
+.font-dekko { font-family: var(--font-dekko); }
+.font-delius { font-family: var(--font-delius); }
+.font-euphoria-script { font-family: var(--font-euphoria-script); }
+.font-fondamento { font-family: var(--font-fondamento); }
+.font-fuzzy-bubbles { font-family: var(--font-fuzzy-bubbles); }
+.font-gamja-flower { font-family: var(--font-gamja-flower); }
+.font-gloria-hallelujah { font-family: var(--font-gloria-hallelujah); }
+.font-gochi-hand { font-family: var(--font-gochi-hand); }
+.font-grand-hotel { font-family: var(--font-grand-hotel); }
+.font-handlee { font-family: var(--font-handlee); }
+.font-homemade-apple { font-family: var(--font-homemade-apple); }
+.font-italianno { font-family: var(--font-italianno); }
+.font-jim-nightshade { font-family: var(--font-jim-nightshade); }
+.font-just-another-hand { font-family: var(--font-just-another-hand); }
+.font-just-me-again-down-here { font-family: var(--font-just-me-again-down-here); }
+.font-kaushan-script { font-family: var(--font-kaushan-script); }
+.font-kristi { font-family: var(--font-kristi); }
+.font-la-belle-aurore { font-family: var(--font-la-belle-aurore); }
+.font-league-script { font-family: var(--font-league-script); }
+.font-leckerli-one { font-family: var(--font-leckerli-one); }
+.font-loved-by-the-king { font-family: var(--font-loved-by-the-king); }
+.font-lovers-quarrel { font-family: var(--font-lovers-quarrel); }
+.font-marck-script { font-family: var(--font-marck-script); }
+.font-meddon { font-family: var(--font-meddon); }
+.font-merienda { font-family: var(--font-merienda); }
+.font-mr-dafoe { font-family: var(--font-mr-dafoe); }
+.font-mr-de-haviland { font-family: var(--font-mr-de-haviland); }
+.font-mrs-saint-delafield { font-family: var(--font-mrs-saint-delafield); }
+.font-mrs-sheppards { font-family: var(--font-mrs-sheppards); }
+.font-nanum-pen-script { font-family: var(--font-nanum-pen-script); }
+.font-neucha { font-family: var(--font-neucha); }
+.font-niconne { font-family: var(--font-niconne); }
+.font-norican { font-family: var(--font-norican); }
+.font-nothing-you-could-do { font-family: var(--font-nothing-you-could-do); }
+.font-pangolin { font-family: var(--font-pangolin); }
+.font-parisienne { font-family: var(--font-parisienne); }
+.font-petit-formal-script { font-family: var(--font-petit-formal-script); }
+.font-pinyon-script { font-family: var(--font-pinyon-script); }
+.font-playball { font-family: var(--font-playball); }
+.font-qwigley { font-family: var(--font-qwigley); }
+.font-rancho { font-family: var(--font-rancho); }
+.font-reenie-beanie { font-family: var(--font-reenie-beanie); }
+.font-rochester { font-family: var(--font-rochester); }
+.font-rock-salt { font-family: var(--font-rock-salt); }
+.font-rouge-script { font-family: var(--font-rouge-script); }
+.font-ruge-boogie { font-family: var(--font-ruge-boogie); }
+.font-ruthie { font-family: var(--font-ruthie); }
+.font-schoolbell { font-family: var(--font-schoolbell); }
+.font-seaweed-script { font-family: var(--font-seaweed-script); }
+.font-short-stack { font-family: var(--font-short-stack); }
+.font-single-day { font-family: var(--font-single-day); }
+.font-sofia { font-family: var(--font-sofia); }
+.font-sriracha { font-family: var(--font-sriracha); }
+.font-style-script { font-family: var(--font-style-script); }
+.font-sue-ellen-francisco { font-family: var(--font-sue-ellen-francisco); }
+.font-sunshiney { font-family: var(--font-sunshiney); }
+.font-swanky-and-moo-moo { font-family: var(--font-swanky-and-moo-moo); }
+.font-tangerine { font-family: var(--font-tangerine); }
+.font-the-girl-next-door { font-family: var(--font-the-girl-next-door); }
+.font-waiting-for-the-sunrise { font-family: var(--font-waiting-for-the-sunrise); }
+.font-walter-turncoat { font-family: var(--font-walter-turncoat); }
+.font-windsong { font-family: var(--font-windsong); }
+.font-yesteryear { font-family: var(--font-yesteryear); }
+.font-zeyada { font-family: var(--font-zeyada); }
+.font-windsong-script { font-family: var(--font-windsong-script); }
+.font-yesteryear-script { font-family: var(--font-yesteryear-script); }
+.font-zeyada-script { font-family: var(--font-zeyada-script); }
+.font-afacad { font-family: var(--font-afacad); }
+.font-afacad-flux { font-family: var(--font-afacad-flux); }
+.font-agbalumo { font-family: var(--font-agbalumo); }
+.font-akaya-kanadaka { font-family: var(--font-akaya-kanadaka); }
+.font-akaya-telivigala { font-family: var(--font-akaya-telivigala); }
+.font-akronim { font-family: var(--font-akronim); }
+.font-aladin { font-family: var(--font-aladin); }
+.font-alata-script { font-family: var(--font-alata-script); }
+.font-alatsi-script { font-family: var(--font-alatsi-script); }
+.font-aldrich-script { font-family: var(--font-aldrich-script); }
+.font-alef-script { font-family: var(--font-alef-script); }
+.font-alegreya-script { font-family: var(--font-alegreya-script); }
+.font-alexandria { font-family: var(--font-alexandria); }
+.font-alfa-script { font-family: var(--font-alfa-script); }
+.font-alice-script { font-family: var(--font-alice-script); }
+.font-alike-script { font-family: var(--font-alike-script); }
+.font-alkalami { font-family: var(--font-alkalami); }
+.font-alkatra { font-family: var(--font-alkatra); }
+.font-allan { font-family: var(--font-allan); }
+.font-allerta-script { font-family: var(--font-allerta-script); }
+.font-allerta-stencil { font-family: var(--font-allerta-stencil); }
+.font-allison { font-family: var(--font-allison); }
+.font-allura-script { font-family: var(--font-allura-script); }
+.font-almendra-script { font-family: var(--font-almendra-script); }
+.font-aloevera { font-family: var(--font-aloevera); }
+.font-alpine { font-family: var(--font-alpine); }
+.font-amaranth-script { font-family: var(--font-amaranth-script); }
+.font-amatic-script { font-family: var(--font-amatic-script); }
+.font-amethysta-script { font-family: var(--font-amethysta-script); }
+.font-amiko-script { font-family: var(--font-amiko-script); }
+.font-amiri-script { font-family: var(--font-amiri-script); }
+.font-amita-script { font-family: var(--font-amita-script); }
+.font-anaheim-script { font-family: var(--font-anaheim-script); }
+.font-andada-script { font-family: var(--font-andada-script); }
+.font-andika-script { font-family: var(--font-andika-script); }
+.font-angkor-script { font-family: var(--font-angkor-script); }
+.font-annie-script { font-family: var(--font-annie-script); }
+.font-anonymous-script { font-family: var(--font-anonymous-script); }
+.font-antic-script { font-family: var(--font-antic-script); }
+.font-anton-script { font-family: var(--font-anton-script); }
+.font-anybody-script { font-family: var(--font-anybody-script); }
+.font-aoboshi-script { font-family: var(--font-aoboshi-script); }
+.font-arapey-script { font-family: var(--font-arapey-script); }
+.font-arbutus-script { font-family: var(--font-arbutus-script); }
+.font-architects-script { font-family: var(--font-architects-script); }
+.font-archivo-script { font-family: var(--font-archivo-script); }
+.font-aref-script { font-family: var(--font-aref-script); }
+.font-arima-script { font-family: var(--font-arima-script); }
+.font-arimo-script { font-family: var(--font-arimo-script); }
+.font-armata-script { font-family: var(--font-armata-script); }
+.font-arsenal-script { font-family: var(--font-arsenal-script); }
+.font-artifika-script { font-family: var(--font-artifika-script); }
+.font-arvo-script { font-family: var(--font-arvo-script); }
+.font-comic-neue { font-family: var(--font-comic-neue); }
+.font-corinthia { font-family: var(--font-corinthia); }
+.font-itim { font-family: var(--font-itim); }
+.font-hachi-maru-pop { font-family: var(--font-hachi-maru-pop); }
+.font-playpen-sans { font-family: var(--font-playpen-sans); }
+.font-vujahday-script { font-family: var(--font-vujahday-script); }
+.font-oooh-baby { font-family: var(--font-oooh-baby); }
+.font-shadows-into-light-two { font-family: var(--font-shadows-into-light-two); }
+.font-mali { font-family: var(--font-mali); }
+.font-gaegu { font-family: var(--font-gaegu); }
+.font-herr-von-muellerhoff { font-family: var(--font-herr-von-muellerhoff); }
+.font-nanum-brush-script { font-family: var(--font-nanum-brush-script); }
+.font-sedgwick-ave-display { font-family: var(--font-sedgwick-ave-display); }
+.font-qwitcher-grypen { font-family: var(--font-qwitcher-grypen); }
+.font-whisper { font-family: var(--font-whisper); }
+.font-hurricane { font-family: var(--font-hurricane); }
+.font-arizonia { font-family: var(--font-arizonia); }
+.font-ephesis { font-family: var(--font-ephesis); }
+.font-over-the-rainbow { font-family: var(--font-over-the-rainbow); }
+.font-lxgw-wenkai-tc { font-family: var(--font-lxgw-wenkai-tc); }
+.font-meow-script { font-family: var(--font-meow-script); }
+.font-beth-ellen { font-family: var(--font-beth-ellen); }
+.font-hi-melody { font-family: var(--font-hi-melody); }
+.font-borel { font-family: var(--font-borel); }
+.font-square-peg { font-family: var(--font-square-peg); }
+.font-quintessential { font-family: var(--font-quintessential); }
+.font-aguafina-script { font-family: var(--font-aguafina-script); }
+.font-vibur { font-family: var(--font-vibur); }
+.font-long-cang { font-family: var(--font-long-cang); }
+.font-delicious-handrawn { font-family: var(--font-delicious-handrawn); }
+.font-playwrite-us-trad { font-family: var(--font-playwrite-us-trad); }
+.font-yomogi { font-family: var(--font-yomogi); }
+.font-carattere { font-family: var(--font-carattere); }
+.font-give-you-glory { font-family: var(--font-give-you-glory); }
+.font-bilbo-swash-caps { font-family: var(--font-bilbo-swash-caps); }
+.font-grape-nuts { font-family: var(--font-grape-nuts); }
+.font-imperial-script { font-family: var(--font-imperial-script); }
+.font-patrick-hand-sc { font-family: var(--font-patrick-hand-sc); }
+.font-ballet { font-family: var(--font-ballet); }
+.font-waterfall { font-family: var(--font-waterfall); }
+.font-fuggles { font-family: var(--font-fuggles); }
+.font-zhi-mang-xing { font-family: var(--font-zhi-mang-xing); }
+.font-crafty-girls { font-family: var(--font-crafty-girls); }
+.font-sedgwick-ave { font-family: var(--font-sedgwick-ave); }
+.font-birthstone-bounce { font-family: var(--font-birthstone-bounce); }
+.font-delius-swash-caps { font-family: var(--font-delius-swash-caps); }
+.font-julee { font-family: var(--font-julee); }
+.font-edu-tas-beginner { font-family: var(--font-edu-tas-beginner); }
+.font-eagle-lake { font-family: var(--font-eagle-lake); }
+.font-east-sea-dokdo { font-family: var(--font-east-sea-dokdo); }
+.font-devonshire { font-family: var(--font-devonshire); }
+.font-beau-rivage { font-family: var(--font-beau-rivage); }
+.font-the-nautigal { font-family: var(--font-the-nautigal); }
+
+/* Monospace */
+.font-jetbrains-mono { font-family: var(--font-jetbrains-mono); }
+.font-fira-code { font-family: var(--font-fira-code); }
+.font-source-code-pro { font-family: var(--font-source-code-pro); }
+.font-ibm-plex-mono { font-family: var(--font-ibm-plex-mono); }
+.font-roboto-mono { font-family: var(--font-roboto-mono); }
+.font-space-mono { font-family: var(--font-space-mono); }
+.font-inconsolata { font-family: var(--font-inconsolata); }
+.font-ubuntu-mono { font-family: var(--font-ubuntu-mono); }
+.font-overpass-mono { font-family: var(--font-overpass-mono); }
+.font-cutive-mono { font-family: var(--font-cutive-mono); }
+.font-anonymous-pro { font-family: var(--font-anonymous-pro); }
+.font-azeret-mono { font-family: var(--font-azeret-mono); }
+.font-b612-mono { font-family: var(--font-b612-mono); }
+.font-courier-prime { font-family: var(--font-courier-prime); }
+.font-dm-mono { font-family: var(--font-dm-mono); }
+.font-fira-mono { font-family: var(--font-fira-mono); }
+.font-fragment-mono { font-family: var(--font-fragment-mono); }
+.font-geist-mono { font-family: var(--font-geist-mono); }
+.font-intel-one-mono { font-family: var(--font-intel-one-mono); }
+.font-lekton { font-family: var(--font-lekton); }
+.font-liberation-mono { font-family: var(--font-liberation-mono); }
+.font-martian-mono { font-family: var(--font-martian-mono); }
+.font-nanum-gothic-coding { font-family: var(--font-nanum-gothic-coding); }
+.font-nova-mono { font-family: var(--font-nova-mono); }
+.font-oxygen-mono { font-family: var(--font-oxygen-mono); }
+.font-pt-mono { font-family: var(--font-pt-mono); }
+.font-red-hat-mono { font-family: var(--font-red-hat-mono); }
+.font-share-tech-mono { font-family: var(--font-share-tech-mono); }
+.font-sometype-mono { font-family: var(--font-sometype-mono); }
+.font-spline-sans-mono { font-family: var(--font-spline-sans-mono); }
+.font-syne-mono { font-family: var(--font-syne-mono); }
+.font-victor-mono { font-family: var(--font-victor-mono); }
+.font-xanh-mono { font-family: var(--font-xanh-mono); }
+.font-google-sans-code { font-family: var(--font-google-sans-code); }
+.font-cousine { font-family: var(--font-cousine); }
+.font-datatype { font-family: var(--font-datatype); }
+.font-kode-mono { font-family: var(--font-kode-mono); }
+.font-reddit-mono { font-family: var(--font-reddit-mono); }
