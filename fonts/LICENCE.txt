@@ -1,0 +1,15 @@
+MYSTYLESHEET FONTS LICENCE
+
+These font files are provided for local, offline use only.
+
+Permitted:
+- Downloading the font files.
+- Installing them locally on personal or work devices.
+- Modifying the font files for local, offline use.
+
+Prohibited:
+- Hosting these font files on any web server or CDN (@font-face).
+- Embedding the font files in public websites or apps.
+- Redistributing original or modified copies without written permission.
+
+For written permission, open an issue at https://github.com/mystylesheet/css/issues
