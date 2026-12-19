@@ -1,9 +1,9 @@
 # Mystylesheet CSS
 
 ## Licensing
-This project is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). 
+This project is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
-If you use **ANY** code from the source:
-- You must disclose the source code of your modified work and the source code you took from this project. This means you are not allowed to use code from this project (even partially) in a closed-source and/or obfuscated application.
-- You must state clearly and obviously to all end users that you are using code from this project.
-- Your application must also be licensed under the same license.
+If you distribute modified versions or derivative works of this stylesheet:
+- Keep the **GPLv3** license notices intact and document your changes.
+- Provide access to the corresponding source code under GPLv3 when distributing.
+- Note that GPLv3 is a strong copyleft license; if you want a file-level alternative (like MPL 2.0) or a permissive license for web embeds, check the project's releases or open an issue.
