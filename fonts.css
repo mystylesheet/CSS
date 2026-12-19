@@ -1,0 +1,1135 @@
+:root {
+  /* Sans-Serif (1-412) */
+  --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-roboto: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-open-sans: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lato: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montserrat: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-poppins: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-source-sans-3: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nunito: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nunito-sans: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-raleway: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-work-sans: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-dm-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-plus-jakarta-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-manrope: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rubik: "Rubik", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ubuntu: "Ubuntu", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-noto-sans: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pt-sans: "PT Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-oswald: "Oswald", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-barlow: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-barlow-condensed: "Barlow Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mukta: "Mukta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fira-sans: "Fira Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-quicksand: "Quicksand", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-karla: "Karla", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-josefin-sans: "Josefin Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cabin: "Cabin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-archivo: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-archivo-narrow: "Archivo Narrow", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hind: "Hind", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-titillium-web: "Titillium Web", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-maven-pro: "Maven Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-exo-2: "Exo 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-assistant: "Assistant", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-figtree: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-heebo: "Heebo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mulish: "Mulish", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kanit: "Kanit", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-inria-sans: "Inria Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sora: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-outfit: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-urbanist: "Urbanist", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-deca: "Lexend Deca", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-exa: "Lexend Exa", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-giga: "Lexend Giga", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-mega: "Lexend Mega", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-peta: "Lexend Peta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-tera: "Lexend Tera", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-zetta: "Lexend Zetta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-public-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-red-hat-display: "Red Hat Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-red-hat-text: "Red Hat Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-epilogue: "Epilogue", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-albert-sans: "Albert Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-be-vietnam-pro: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-readex-pro: "Readex Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-onest: "Onest", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-geist: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-instrument-sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hanken-grotesk: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-schibsted-grotesk: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-bricolage-grotesque: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-familjen-grotesk: "Familjen Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-host-grotesk: "Host Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rethink-sans: "Rethink Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-wix-madefor-display: "Wix Madefor Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-wix-madefor-text: "Wix Madefor Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mona-sans: "Mona Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hubot-sans: "Hubot Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-funnel-sans: "Funnel Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tasa-orbiter: "TASA Orbiter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kumbh-sans: "Kumbh Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jost: "Jost", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sen: "Sen", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-varela-round: "Varela Round", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-varela: "Varela", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-questrial: "Questrial", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-asap: "Asap", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-asap-condensed: "Asap Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-signika: "Signika", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-signika-negative: "Signika Negative", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-catamaran: "Catamaran", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cairo: "Cairo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-tajawal: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-almarai: "Almarai", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-prompt: "Prompt", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sarabun: "Sarabun", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mitr: "Mitr", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-chakra-petch: "Chakra Petch", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-rajdhani: "Rajdhani", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-teko: "Teko", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-saira: "Saira", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-saira-condensed: "Saira Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-saira-semi-condensed: "Saira Semi Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-saira-extra-condensed: "Saira Extra Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-barlow-semi-condensed: "Barlow Semi Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-encode-sans: "Encode Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-encode-sans-condensed: "Encode Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-encode-sans-semi-condensed: "Encode Sans Semi Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-encode-sans-expanded: "Encode Sans Expanded", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fira-sans-condensed: "Fira Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fira-sans-extra-condensed: "Fira Sans Extra Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pt-sans-narrow: "PT Sans Narrow", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pt-sans-caption: "PT Sans Caption", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ubuntu-condensed: "Ubuntu Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-roboto-condensed: "Roboto Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-open-sans-condensed: "Open Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-yanone-kaffeesatz: "Yanone Kaffeesatz", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-golos-text: "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-geologica: "Geologica", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-blinker: "Blinker", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mooli: "Mooli", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-pixelify-sans: "Pixelify Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-teachers: "Teachers", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-reddit-sans: "Reddit Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moderustic: "Moderustic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-latin: "Anek Latin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-devanagari: "Anek Devanagari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-bangla: "Anek Bangla", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-gujarati: "Anek Gujarati", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-kannada: "Anek Kannada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-malayalam: "Anek Malayalam", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-odia: "Anek Odia", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-tamil: "Anek Tamil", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anek-telugu: "Anek Telugu", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anuphan: "Anuphan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-armata: "Armata", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-atkinson-hyperlegible: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-averia-sans-libre: "Averia Sans Libre", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-bai-jamjuree: "Bai Jamjuree", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-2: "Baloo 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-bhai-2: "Baloo Bhai 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-bhaijaan-2: "Baloo Bhaijaan 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-bhaina-2: "Baloo Bhaina 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-chettan-2: "Baloo Chettan 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-da-2: "Baloo Da 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-paaji-2: "Baloo Paaji 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-tamma-2: "Baloo Tamma 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-baloo-thambi-2: "Baloo Thambi 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-basic: "Basic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-beiruti: "Beiruti", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-belleza: "Belleza", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-big-shoulders-display: "Big Shoulders Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-big-shoulders-text: "Big Shoulders Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-biorhyme-expanded: "BioRhyme Expanded", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-braah-one: "Braah One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-brygada-1918: "Brygada 1918", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-bubbler-one: "Bubbler One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cairolo: "Cairolo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cantarell: "Cantarell", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-carrois-gothic: "Carrois Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-carrois-gothic-sc: "Carrois Gothic SC", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-castoro-titling: "Castoro Titling", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-changa: "Changa", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-chau-philomene-one: "Chau Philomene One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-chivo: "Chivo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-chivo-mono: "Chivo Mono", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-coda: "Coda", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-commissioner: "Commissioner", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-content: "Content", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-cuprum: "Cuprum", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-days-one: "Days One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-didact-gothic: "Didact Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-dm-sans-opt: "DM Sans Opt", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-doppio-one: "Doppio One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-dorsa: "Dorsa", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-dosis: "Dosis", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-economica: "Economica", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-el-messiri: "El Messiri", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-electrolize: "Electrolize", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-englebert: "Englebert", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-enriqueta: "Enriqueta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-epilogue-variable: "Epilogue Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-esbuild-sans: "Esbuild Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-etna-sans: "Etna Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-exo: "Exo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-federo: "Federo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fjalla-one: "Fjalla One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-francois-one: "Francois One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-fredoka-variable: "Fredoka Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gafata: "Gafata", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-galdeano: "Galdeano", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gantari: "Gantari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gemunu-libre: "Gemunu Libre", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-genos: "Genos", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gentium-book-plus: "Gentium Book Plus", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gentium-plus: "Gentium Plus", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-geo: "Geo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gfs-neohellenic: "GFS Neohellenic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gidugu: "Gidugu", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-glegoo: "Glegoo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gochi-sans: "Gochi Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gordita: "Gordita", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gothic-a1: "Gothic A1", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gotu: "Gotu", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gowun-dodum: "Gowun Dodum", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gridular: "Gridular", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gudea: "Gudea", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gulzar: "Gulzar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gupter: "Gupter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gurajada: "Gurajada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hammersmith-one: "Hammersmith One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-harmattan: "Harmattan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-headland-one: "Headland One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hepta-slab: "Hepta Slab", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hermit: "Hermit", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hind-guntur: "Hind Guntur", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hind-madurai: "Hind Madurai", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hind-siliguri: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hind-vadodara: "Hind Vadodara", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-homenaje: "Homenaje", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-arabic: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-condensed: "IBM Plex Sans Condensed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-devanagari: "IBM Plex Sans Devanagari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-hebrew: "IBM Plex Sans Hebrew", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-jp: "IBM Plex Sans JP", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-kr: "IBM Plex Sans KR", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ibm-plex-sans-thai: "IBM Plex Sans Thai", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-imprima: "Imprima", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-inclusive-sans: "Inclusive Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-inconsolata-variable: "Inconsolata Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-inter-tight: "Inter Tight", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-iowan-old-style: "Iowan Old Style", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jaldi: "Jaldi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jockey-one: "Jockey One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jomhuria: "Jomhuria", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jomolhari: "Jomolhari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-jura: "Jura", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kablammo: "Kablammo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kadwa: "Kadwa", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kaisei-decol: "Kaisei Decol", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kaisei-harunoumi: "Kaisei HarunoUmi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kaisei-opti: "Kaisei Opti", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kaisei-tokumin: "Kaisei Tokumin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kdam-thmor-pro: "Kdam Thmor Pro", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-keania-sans: "Keania Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-khand: "Khand", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-khmer: "Khmer", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-khula: "Khula", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kite-one: "Kite One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-klee-one: "Klee One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-koho: "KoHo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kodchasan: "Kodchasan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-koh-santepheap: "Koh Santepheap", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kolker-brush: "Kolker Brush", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kosugi: "Kosugi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kosugi-maru: "Kosugi Maru", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kotta-one: "Kotta One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-koulen-sans: "Koulen Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-krub: "Krub", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kufam: "Kufam", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-kulim-park: "Kulim Park", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-laila: "Laila", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lakki-reddy: "Lakki Reddy", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lancelot: "Lancelot", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-langar: "Langar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-larabie: "Larabie", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lateef: "Lateef", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lato-variable: "Lato Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-league-gothic: "League Gothic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-league-spartan: "League Spartan", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-leckerli-sans: "Leckerli Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ledger: "Ledger", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lekton-sans: "Lekton Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lemon: "Lemon", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lemonada: "Lemonada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lexend-deca-variable: "Lexend Deca Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-128: "Libre Barcode 128", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-128-text: "Libre Barcode 128 Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-39: "Libre Barcode 39", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-39-extended: "Libre Barcode 39 Extended", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-39-text: "Libre Barcode 39 Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-barcode-ean13-text: "Libre Barcode EAN13 Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-caslon-display: "Libre Caslon Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-caslon-text: "Libre Caslon Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-libre-franklin: "Libre Franklin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-licorice: "Licorice", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-life-savers: "Life Savers", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lilita-sans: "Lilita Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lily-script: "Lily Script", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-limelight-sans: "Limelight Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-linden-sans: "Linden Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-linefont: "Linefont", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lisu-bosa: "Lisu Bosa", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-liu-jian-mao-cao: "Liu Jian Mao Cao", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-livvic: "Livvic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lobster-sans: "Lobster Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lora-variable: "Lora Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-loved-sans: "Loved Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lovers-sans: "Lovers Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lugrasimo: "Lugrasimo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lumanosimo: "Lumanosimo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lunasima: "Lunasima", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-lusitana: "Lusitana", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-luxurious-roman: "Luxurious Roman", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-luxurious-script: "Luxurious Script", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-1: "M PLUS 1", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-1-code: "M PLUS 1 Code", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-1p: "M PLUS 1p", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-2: "M PLUS 2", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-code-latin: "M PLUS Code Latin", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-m-plus-rounded-1c: "M PLUS Rounded 1c", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ma-shan-zheng: "Ma Shan Zheng", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-macondo-sans: "Macondo Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mada: "Mada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-magra: "Magra", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-maharaj: "Maharaj", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-maitree: "Maitree", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-major-mono: "Major Mono", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mako: "Mako", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mallanna: "Mallanna", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mandali: "Mandali", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-manjari: "Manjari", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-manrope-variable: "Manrope Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mansalva: "Mansalva", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-manuale-sans: "Manuale Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-marcellus-sans: "Marcellus Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-marhey: "Marhey", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-markazi-text: "Markazi Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-marko-sans: "Marko Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-marmelad: "Marmelad", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-martel: "Martel", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-martel-sans: "Martel Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-martian-mono-variable: "Martian Mono Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-maru-sans: "Maru Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-masculine: "Masculine", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mate-sans: "Mate Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-matemasie: "Matemasie", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-matura: "Matura", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-maven-sans: "Maven Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mclaren: "McLaren", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mean-fiesta: "Mean Fiesta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-meddon-sans: "Meddon Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-medievalsharp: "MedievalSharp", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-medula-one: "Medula One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-meera-inimai: "Meera Inimai", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-megrim-sans: "Megrim Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-meie-script: "Meie Script", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-melodrama: "Melodrama", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-menbere: "Menbere", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-menlo: "Menlo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-merienda-sans: "Merienda Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-merriweather-sans: "Merriweather Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mervale-script: "Mervale Script", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-metal: "Metal", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-metamorphous: "Metamorphous", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-metrophobic: "Metrophobic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-michroma-sans: "Michroma Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-micro-5: "Micro 5", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-micro-5-chartreuse: "Micro 5 Chartreuse", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mikodacs: "Mikodacs", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-milonga: "Milonga", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-miltonian: "Miltonian", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-miltonian-tattoo: "Miltonian Tattoo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mina: "Mina", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-miniver: "Miniver", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-miriam-libre: "Miriam Libre", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mirza: "Mirza", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-miss-fajardose: "Miss Fajardose", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mitr-sans: "Mitr Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mixed: "Mixed", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mixta: "Mixta", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mochiy-pop-one: "Mochiy Pop One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mochiy-pop-p-one: "Mochiy Pop P One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-modak-sans: "Modak Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-modern-antiqua: "Modern Antiqua", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moderustic-variable: "Moderustic Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mogena: "Mogena", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mohave: "Mohave", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mojangles: "Mojangles", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mokoto: "Mokoto", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-molengo: "Molengo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monda: "Monda", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monofett-sans: "Monofett Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monomaniac-one: "Monomaniac One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monoton-sans: "Monoton Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-monsieur-la-doulaise: "Monsieur La Doulaise", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montaga-sans: "Montaga Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montagu-slab: "Montagu Slab", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montecarlo: "MonteCarlo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montez: "Montez", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montserrat-alternates: "Montserrat Alternates", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-montserrat-subrayada: "Montserrat Subrayada", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moo-lah-lah: "Moo Lah Lah", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mooli-sans: "Mooli Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moon-dance: "Moon Dance", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moontype: "Moontype", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mordred: "Mordred", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-more-sugar: "More Sugar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-morganite: "Morganite", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mori: "Mori", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-morion: "Morion", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-morning-breeze: "Morning Breeze", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-morse: "Morse", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mosaic: "Mosaic", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-moulpali: "Moulpali", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mountains-of-christmas: "Mountains of Christmas", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mouse-memoirs: "Mouse Memoirs", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mr-bedfort: "Mr Bedfort", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mr-dafoe-sans: "Mr Dafoe Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mrs-saint-sans: "Mrs Saint Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-ms-madi: "Ms Madi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mukta-mahee: "Mukta Mahee", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mukta-malar: "Mukta Malar", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mukta-vaani: "Mukta Vaani", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mulish-variable: "Mulish Variable", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-murecho: "Murecho", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-museo: "Museo", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-museo-sans: "Museo Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mystery-quest: "Mystery Quest", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Serif (413-610) */
+  --font-merriweather: "Merriweather", Georgia, "Times New Roman", serif;
+  --font-playfair-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-lora: "Lora", Georgia, "Times New Roman", serif;
+  --font-pt-serif: "PT Serif", Georgia, "Times New Roman", serif;
+  --font-noto-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --font-libre-baskerville: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-eb-garamond: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-cormorant-garamond: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-bitter: "Bitter", Georgia, "Times New Roman", serif;
+  --font-crimson-text: "Crimson Text", Georgia, "Times New Roman", serif;
+  --font-source-serif-4: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-dm-serif-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-arvo: "Arvo", Georgia, "Times New Roman", serif;
+  --font-vollkorn: "Vollkorn", Georgia, "Times New Roman", serif;
+  --font-spectral: "Spectral", Georgia, "Times New Roman", serif;
+  --font-fraunces: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-newsreader: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-rokkitt: "Rokkitt", Georgia, "Times New Roman", serif;
+  --font-bree-serif: "Bree Serif", Georgia, "Times New Roman", serif;
+  --font-domine: "Domine", Georgia, "Times New Roman", serif;
+  --font-crimson-pro: "Crimson Pro", Georgia, "Times New Roman", serif;
+  --font-dm-serif-text: "DM Serif Text", Georgia, "Times New Roman", serif;
+  --font-cormorant: "Cormorant", Georgia, "Times New Roman", serif;
+  --font-cormorant-infant: "Cormorant Infant", Georgia, "Times New Roman", serif;
+  --font-cormorant-sc: "Cormorant SC", Georgia, "Times New Roman", serif;
+  --font-cormorant-upright: "Cormorant Upright", Georgia, "Times New Roman", serif;
+  --font-cormorant-unicase: "Cormorant Unicase", Georgia, "Times New Roman", serif;
+  --font-gelasio: "Gelasio", Georgia, "Times New Roman", serif;
+  --font-alegreya: "Alegreya", Georgia, "Times New Roman", serif;
+  --font-alegreya-sc: "Alegreya SC", Georgia, "Times New Roman", serif;
+  --font-bodoni-moda: "Bodoni Moda", Georgia, "Times New Roman", serif;
+  --font-cardo: "Cardo", Georgia, "Times New Roman", serif;
+  --font-castoro: "Castoro", Georgia, "Times New Roman", serif;
+  --font-caudex: "Caudex", Georgia, "Times New Roman", serif;
+  --font-cinzel-decorative: "Cinzel Decorative", Georgia, "Times New Roman", serif;
+  --font-crete-round: "Crete Round", Georgia, "Times New Roman", serif;
+  --font-faustina: "Faustina", Georgia, "Times New Roman", serif;
+  --font-frank-ruhl-libre: "Frank Ruhl Libre", Georgia, "Times New Roman", serif;
+  --font-gideon-roman: "Gideon Roman", Georgia, "Times New Roman", serif;
+  --font-gilda-display: "Gilda Display", Georgia, "Times New Roman", serif;
+  --font-gloock: "Gloock", Georgia, "Times New Roman", serif;
+  --font-gowun-batang: "Gowun Batang", Georgia, "Times New Roman", serif;
+  --font-graduate: "Graduate", Georgia, "Times New Roman", serif;
+  --font-hedvig-letters-serif: "Hedvig Letters Serif", Georgia, "Times New Roman", serif;
+  --font-im-fell-dw-pica: "IM Fell DW Pica", Georgia, "Times New Roman", serif;
+  --font-im-fell-english: "IM Fell English", Georgia, "Times New Roman", serif;
+  --font-inknut-antiqua: "Inknut Antiqua", Georgia, "Times New Roman", serif;
+  --font-inria-serif: "Inria Serif", Georgia, "Times New Roman", serif;
+  --font-instrument-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-italiana: "Italiana", Georgia, "Times New Roman", serif;
+  --font-jacques-francois: "Jacques Francois", Georgia, "Times New Roman", serif;
+  --font-joan: "Joan", Georgia, "Times New Roman", serif;
+  --font-josefin-slab: "Josefin Slab", Georgia, "Times New Roman", serif;
+  --font-judson: "Judson", Georgia, "Times New Roman", serif;
+  --font-junge: "Junge", Georgia, "Times New Roman", serif;
+  --font-kamaron: "Kamaron", Georgia, "Times New Roman", serif;
+  --font-kameron: "Kameron", Georgia, "Times New Roman", serif;
+  --font-kreon: "Kreon", Georgia, "Times New Roman", serif;
+  --font-kurale: "Kurale", Georgia, "Times New Roman", serif;
+  --font-linden-hill: "Linden Hill", Georgia, "Times New Roman", serif;
+  --font-literata: "Literata", Georgia, "Times New Roman", serif;
+  --font-lustria: "Lustria", Georgia, "Times New Roman", serif;
+  --font-maiden-orange: "Maiden Orange", Georgia, "Times New Roman", serif;
+  --font-manuale: "Manuale", Georgia, "Times New Roman", serif;
+  --font-marcellus: "Marcellus", Georgia, "Times New Roman", serif;
+  --font-marcellus-sc: "Marcellus SC", Georgia, "Times New Roman", serif;
+  --font-marko-one: "Marko One", Georgia, "Times New Roman", serif;
+  --font-mate: "Mate", Georgia, "Times New Roman", serif;
+  --font-mate-sc: "Mate SC", Georgia, "Times New Roman", serif;
+  --font-montaga: "Montaga", Georgia, "Times New Roman", serif;
+  --font-museomoderno: "MuseoModerno", Georgia, "Times New Roman", serif;
+  --font-neuton: "Neuton", Georgia, "Times New Roman", serif;
+  --font-noticia-text: "Noticia Text", Georgia, "Times New Roman", serif;
+  --font-old-standard-tt: "Old Standard TT", Georgia, "Times New Roman", serif;
+  --font-oranienbaum: "Oranienbaum", Georgia, "Times New Roman", serif;
+  --font-oleo-script: "Oleo Script", Georgia, "Times New Roman", serif;
+  --font-ovo: "Ovo", Georgia, "Times New Roman", serif;
+  --font-peddana: "Peddana", Georgia, "Times New Roman", serif;
+  --font-petrona: "Petrona", Georgia, "Times New Roman", serif;
+  --font-piazzolla: "Piazzolla", Georgia, "Times New Roman", serif;
+  --font-playfair: "Playfair", Georgia, "Times New Roman", serif;
+  --font-playfair-display-sc: "Playfair Display SC", Georgia, "Times New Roman", serif;
+  --font-podkova: "Podkova", Georgia, "Times New Roman", serif;
+  --font-poly: "Poly", Georgia, "Times New Roman", serif;
+  --font-pragati-narrow: "Pragati Narrow", Georgia, "Times New Roman", serif;
+  --font-prata: "Prata", Georgia, "Times New Roman", serif;
+  --font-prociono: "Prociono", Georgia, "Times New Roman", serif;
+  --font-quando: "Quando", Georgia, "Times New Roman", serif;
+  --font-quattrocento: "Quattrocento", Georgia, "Times New Roman", serif;
+  --font-ramaraja: "Ramaraja", Georgia, "Times New Roman", serif;
+  --font-redressed: "Redressed", Georgia, "Times New Roman", serif;
+  --font-rasa: "Rasa", Georgia, "Times New Roman", serif;
+  --font-roboto-slab: "Roboto Slab", Georgia, "Times New Roman", serif;
+  --font-rosarivo: "Rosarivo", Georgia, "Times New Roman", serif;
+  --font-rufina: "Rufina", Georgia, "Times New Roman", serif;
+  --font-sanchez: "Sanchez", Georgia, "Times New Roman", serif;
+  --font-sawarabi-mincho: "Sawarabi Mincho", Georgia, "Times New Roman", serif;
+  --font-scheherazade-new: "Scheherazade New", Georgia, "Times New Roman", serif;
+  --font-scope-one: "Scope One", Georgia, "Times New Roman", serif;
+  --font-shippori-mincho: "Shippori Mincho", Georgia, "Times New Roman", serif;
+  --font-slabo-13px: "Slabo 13px", Georgia, "Times New Roman", serif;
+  --font-slabo-27px: "Slabo 27px", Georgia, "Times New Roman", serif;
+  --font-sorts-mill-goudy: "Sorts Mill Goudy", Georgia, "Times New Roman", serif;
+  --font-stix-two-text: "STIX Two Text", Georgia, "Times New Roman", serif;
+  --font-stoke: "Stoke", Georgia, "Times New Roman", serif;
+  --font-suez-one: "Suez One", Georgia, "Times New Roman", serif;
+  --font-suranna: "Suranna", Georgia, "Times New Roman", serif;
+  --font-suravaram: "Suravaram", Georgia, "Times New Roman", serif;
+  --font-tienne: "Tienne", Georgia, "Times New Roman", serif;
+  --font-tinos: "Tinos", Georgia, "Times New Roman", serif;
+  --font-trirong: "Trirong", Georgia, "Times New Roman", serif;
+  --font-trocchi: "Trocchi", Georgia, "Times New Roman", serif;
+  --font-trykker: "Trykker", Georgia, "Times New Roman", serif;
+  --font-ultra: "Ultra", Georgia, "Times New Roman", serif;
+  --font-unna: "Unna", Georgia, "Times New Roman", serif;
+  --font-vesper-libre: "Vesper Libre", Georgia, "Times New Roman", serif;
+  --font-vidaloka: "Vidaloka", Georgia, "Times New Roman", serif;
+  --font-volkhov: "Volkhov", Georgia, "Times New Roman", serif;
+  --font-yeseva-one: "Yeseva One", Georgia, "Times New Roman", serif;
+  --font-young-serif: "Young Serif", Georgia, "Times New Roman", serif;
+  --font-zcool-xiaowei: "ZCOOL XiaoWei", Georgia, "Times New Roman", serif;
+  --font-zilla-slab: "Zilla Slab", Georgia, "Times New Roman", serif;
+  --font-zilla-slab-highlight: "Zilla Slab Highlight", Georgia, "Times New Roman", serif;
+  --font-amiri: "Amiri", Georgia, "Times New Roman", serif;
+  --font-andada-pro: "Andada Pro", Georgia, "Times New Roman", serif;
+  --font-antic-didone: "Antic Didone", Georgia, "Times New Roman", serif;
+  --font-antic-slab: "Antic Slab", Georgia, "Times New Roman", serif;
+  --font-artifika: "Artifika", Georgia, "Times New Roman", serif;
+  --font-averia-serif-libre: "Averia Serif Libre", Georgia, "Times New Roman", serif;
+  --font-baskervville: "Baskervville", Georgia, "Times New Roman", serif;
+  --font-bellefair: "Bellefair", Georgia, "Times New Roman", serif;
+  --font-belgrano: "Belgrano", Georgia, "Times New Roman", serif;
+  --font-bentham: "Bentham", Georgia, "Times New Roman", serif;
+  --font-biorhyme: "BioRhyme", Georgia, "Times New Roman", serif;
+  --font-brawler: "Brawler", Georgia, "Times New Roman", serif;
+  --font-caladea: "Caladea", Georgia, "Times New Roman", serif;
+  --font-cambo: "Cambo", Georgia, "Times New Roman", serif;
+  --font-cantata-one: "Cantata One", Georgia, "Times New Roman", serif;
+  --font-kalnia: "Kalnia", Georgia, "Times New Roman", serif;
+  --font-kalnia-glaze: "Kalnia Glaze", Georgia, "Times New Roman", serif;
+  --font-alegreya-sans: "Alegreya Sans", Georgia, "Times New Roman", serif;
+  --font-alegreya-sans-sc: "Alegreya Sans SC", Georgia, "Times New Roman", serif;
+  --font-aleo: "Aleo", Georgia, "Times New Roman", serif;
+  --font-alice: "Alice", Georgia, "Times New Roman", serif;
+  --font-alike: "Alike", Georgia, "Times New Roman", serif;
+  --font-alike-angular: "Alike Angular", Georgia, "Times New Roman", serif;
+  --font-almendra: "Almendra", Georgia, "Times New Roman", serif;
+  --font-almendra-display: "Almendra Display", Georgia, "Times New Roman", serif;
+  --font-almendra-sc: "Almendra SC", Georgia, "Times New Roman", serif;
+  --font-amarante: "Amarante", Georgia, "Times New Roman", serif;
+  --font-amaranth: "Amaranth", Georgia, "Times New Roman", serif;
+  --font-amethysta: "Amethysta", Georgia, "Times New Roman", serif;
+  --font-amiko: "Amiko", Georgia, "Times New Roman", serif;
+  --font-amiri-quran: "Amiri Quran", Georgia, "Times New Roman", serif;
+  --font-amita: "Amita", Georgia, "Times New Roman", serif;
+  --font-anaheim: "Anaheim", Georgia, "Times New Roman", serif;
+  --font-andika: "Andika", Georgia, "Times New Roman", serif;
+  --font-angkor: "Angkor", Georgia, "Times New Roman", serif;
+  --font-annapurna-sil: "Annapurna SIL", Georgia, "Times New Roman", serif;
+  --font-annie-use-your-telescope: "Annie Use Your Telescope", Georgia, "Times New Roman", serif;
+  --font-anonymous-serif: "Anonymous Serif", Georgia, "Times New Roman", serif;
+  --font-antic: "Antic", Georgia, "Times New Roman", serif;
+  --font-anton-serif: "Anton Serif", Georgia, "Times New Roman", serif;
+  --font-anybody: "Anybody", Georgia, "Times New Roman", serif;
+  --font-aoboshi-one: "Aoboshi One", Georgia, "Times New Roman", serif;
+  --font-arapey: "Arapey", Georgia, "Times New Roman", serif;
+  --font-arbutus: "Arbutus", Georgia, "Times New Roman", serif;
+  --font-arbutus-slab: "Arbutus Slab", Georgia, "Times New Roman", serif;
+  --font-architects-serif: "Architects Serif", Georgia, "Times New Roman", serif;
+  --font-archivo-serif: "Archivo Serif", Georgia, "Times New Roman", serif;
+  --font-are-you-serious: "Are You Serious", Georgia, "Times New Roman", serif;
+  --font-aref-ruqaa: "Aref Ruqaa", Georgia, "Times New Roman", serif;
+  --font-aref-ruqaa-ink: "Aref Ruqaa Ink", Georgia, "Times New Roman", serif;
+  --font-arima: "Arima", Georgia, "Times New Roman", serif;
+  --font-arimo: "Arimo", Georgia, "Times New Roman", serif;
+  --font-armata-serif: "Armata Serif", Georgia, "Times New Roman", serif;
+  --font-arsenal: "Arsenal", Georgia, "Times New Roman", serif;
+  --font-arsenal-sc: "Arsenal SC", Georgia, "Times New Roman", serif;
+  --font-artifika-serif: "Artifika Serif", Georgia, "Times New Roman", serif;
+  --font-arvo-serif: "Arvo Serif", Georgia, "Times New Roman", serif;
+  --font-asap-serif: "Asap Serif", Georgia, "Times New Roman", serif;
+  --font-asar: "Asar", Georgia, "Times New Roman", serif;
+  --font-asset: "Asset", Georgia, "Times New Roman", serif;
+  --font-assistant-serif: "Assistant Serif", Georgia, "Times New Roman", serif;
+  --font-astloch: "Astloch", Georgia, "Times New Roman", serif;
+  --font-asul: "Asul", Georgia, "Times New Roman", serif;
+  --font-athiti-serif: "Athiti Serif", Georgia, "Times New Roman", serif;
+  --font-atma: "Atma", Georgia, "Times New Roman", serif;
+  --font-atomic-age: "Atomic Age", Georgia, "Times New Roman", serif;
+  --font-aubrey: "Aubrey", Georgia, "Times New Roman", serif;
+  --font-audiowide-serif: "Audiowide Serif", Georgia, "Times New Roman", serif;
+  --font-autour-one: "Autour One", Georgia, "Times New Roman", serif;
+  --font-average: "Average", Georgia, "Times New Roman", serif;
+  --font-average-sans: "Average Sans", Georgia, "Times New Roman", serif;
+  --font-averia-gruesa-libre: "Averia Gruesa Libre", Georgia, "Times New Roman", serif;
+  --font-averia-libre: "Averia Libre", Georgia, "Times New Roman", serif;
+  --font-averia-sans: "Averia Sans", Georgia, "Times New Roman", serif;
+  --font-azeret-serif: "Azeret Serif", Georgia, "Times New Roman", serif;
+
+  /* Display (611-813) */
+  --font-bebas-neue: "Bebas Neue", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-anton: "Anton", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-abril-fatface: "Abril Fatface", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-alfa-slab-one: "Alfa Slab One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lobster: "Lobster", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-righteous: "Righteous", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fredoka: "Fredoka", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-comfortaa: "Comfortaa", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lilita-one: "Lilita One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bangers: "Bangers", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-permanent-marker: "Permanent Marker", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-cinzel: "Cinzel", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-titan-one: "Titan One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-press-start-2p: "Press Start 2P", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-monoton: "Monoton", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-luckiest-guy: "Luckiest Guy", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-orbitron: "Orbitron", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-space-grotesk: "Space Grotesk", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-syne: "Syne", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unbounded: "Unbounded", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-archivo-black: "Archivo Black", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-black-ops-one: "Black Ops One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bungee: "Bungee", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bungee-inline: "Bungee Inline", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bungee-outline: "Bungee Outline", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bungee-shade: "Bungee Shade", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-bungee-spice: "Bungee Spice", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-carter-one: "Carter One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-changa-one: "Changa One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-chewy: "Chewy", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-chicle: "Chicle", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-concert-one: "Concert One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-contrail-one: "Contrail One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-creepster: "Creepster", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dela-gothic-one: "Dela Gothic One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-diplomata: "Diplomata", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-dotgothic16: "DotGothic16", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-emblema-one: "Emblema One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-erica-one: "Erica One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-faster-one: "Faster One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fascinate: "Fascinate", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-flamenco: "Flamenco", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-fugaz-one: "Fugaz One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-goblin-one: "Goblin One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-gravitas-one: "Gravitas One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-gruppo: "Gruppo", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-hanalei: "Hanalei", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-holtwood-one-sc: "Holtwood One SC", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-honk: "Honk", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-iceberg: "Iceberg", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-iceland: "Iceland", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-irish-grover: "Irish Grover", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jolly-lodger: "Jolly Lodger", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kelly-slab: "Kelly Slab", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-keania-one: "Keania One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-knewave: "Knewave", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-koulen: "Koulen", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lalezar: "Lalezar", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-limelight: "Limelight", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lobster-two: "Lobster Two", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-londrina-solid: "Londrina Solid", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-londrina-outline: "Londrina Outline", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-macondo: "Macondo", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-major-mono-display: "Major Mono Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-megrim: "Megrim", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-metal-mania: "Metal Mania", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-michroma: "Michroma", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-monofett: "Monofett", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-moul: "Moul", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-nabla: "Nabla", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-nosifer: "Nosifer", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-nova-square: "Nova Square", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-oi: "Oi", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-orelega-one: "Orelega One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-peralta: "Peralta", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-piedra: "Piedra", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-pirata-one: "Pirata One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-plaster: "Plaster", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-poetsen-one: "Poetsen One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-poller-one: "Poller One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-potta-one: "Potta One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-prosto-one: "Prosto One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-racing-sans-one: "Racing Sans One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rammetto-one: "Rammetto One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rampart-one: "Rampart One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-reggae-one: "Reggae One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rowdies: "Rowdies", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-bubbles: "Rubik Bubbles", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-glitch: "Rubik Glitch", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-mono-one: "Rubik Mono One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-moonrocks: "Rubik Moonrocks", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rubik-puddles: "Rubik Puddles", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-russo-one: "Russo One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-rye: "Rye", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sancreek: "Sancreek", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sarina: "Sarina", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-seymour-one: "Seymour One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-shojumaru: "Shojumaru", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-shrikhand: "Shrikhand", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sigmar-one: "Sigmar One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-silkscreen: "Silkscreen", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-skranji: "Skranji", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-smokum: "Smokum", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-sonsie-one: "Sonsie One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-special-elite: "Special Elite", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-squada-one: "Squada One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-staatliches: "Staatliches", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-stalinist-one: "Stalinist One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-stardos-stencil: "Stardos Stencil", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-syncopate: "Syncopate", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-trade-winds: "Trade Winds", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-train-one: "Train One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-turret-road: "Turret Road", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-uncial-antiqua: "Uncial Antiqua", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-unifrakturmaguntia: "UnifrakturMaguntia", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-vampiro-one: "Vampiro One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-vast-shadow: "Vast Shadow", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-vt323: "VT323", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-wallpoet: "Wallpoet", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-wendy-one: "Wendy One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-zcool-kuaile: "ZCOOL KuaiLe", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jersey-10: "Jersey 10", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jersey-15: "Jersey 15", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jersey-20: "Jersey 20", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jersey-25: "Jersey 25", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jacquard-12: "Jacquard 12", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-jacquard-24: "Jacquard 24", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kablammo-display: "Kablammo Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-karantina: "Karantina", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kenia: "Kenia", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-knewave-display: "Knewave Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-koulen-display: "Koulen Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-krungthep: "Krungthep", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kumar-one: "Kumar One", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kumar-one-outline: "Kumar One Outline", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-kumbh-display: "Kumbh Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lalezar-display: "Lalezar Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lancelot-display: "Lancelot Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-langar-display: "Langar Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lao-muang-don: "Lao Muang Don", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lao-muang-khong: "Lao Muang Khong", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lao-sans-pro: "Lao Sans Pro", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lato-display: "Lato Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lavishly-yours: "Lavishly Yours", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-league-display: "League Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-leckerli-display: "Leckerli Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-ledger-display: "Ledger Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lekton-display: "Lekton Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lemon-display: "Lemon Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lemonada-display: "Lemonada Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lexend-display: "Lexend Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-libre-display: "Libre Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-life-display: "Life Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lilita-display: "Lilita Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lily-display: "Lily Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-limelight-display: "Limelight Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-linden-display: "Linden Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-linefont-display: "Linefont Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lisu-display: "Lisu Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-liu-display: "Liu Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-livvic-display: "Livvic Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lobster-display: "Lobster Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lora-display: "Lora Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-loved-display: "Loved Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lovers-display: "Lovers Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lugrasimo-display: "Lugrasimo Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lumanosimo-display: "Lumanosimo Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lunasima-display: "Lunasima Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-lusitana-display: "Lusitana Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-luxurious-display: "Luxurious Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-m-plus-display: "M PLUS Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-ma-shan-display: "Ma Shan Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-macondo-display: "Macondo Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mada-display: "Mada Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-magra-display: "Magra Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-maharaj-display: "Maharaj Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-maitree-display: "Maitree Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mako-display: "Mako Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mallanna-display: "Mallanna Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mandali-display: "Mandali Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-manjari-display: "Manjari Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-manrope-display: "Manrope Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mansalva-display: "Mansalva Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-manuale-display: "Manuale Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-marcellus-display: "Marcellus Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-marhey-display: "Marhey Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-markazi-display: "Markazi Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-marko-display: "Marko Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-marmelad-display: "Marmelad Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-martel-display: "Martel Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-martian-display: "Martian Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-maru-display: "Maru Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-masculine-display: "Masculine Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mate-display: "Mate Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-matemasie-display: "Matemasie Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-maven-display: "Maven Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-mclaren-display: "McLaren Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-medieval-display: "Medieval Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-medula-display: "Medula Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-meera-display: "Meera Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-megrim-display: "Megrim Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-meie-display: "Meie Display", Impact, "Arial Narrow", system-ui, sans-serif;
+  --font-melodrama-display: "Melodrama Display", Impact, "Arial Narrow", system-ui, sans-serif;
+
+  /* Handwriting & Script (814-967) */
+  --font-pacifico: "Pacifico", cursive, "Comic Sans MS", sans-serif;
+  --font-dancing-script: "Dancing Script", cursive, "Comic Sans MS", sans-serif;
+  --font-caveat: "Caveat", cursive, "Comic Sans MS", sans-serif;
+  --font-shadows-into-light: "Shadows Into Light", cursive, "Comic Sans MS", sans-serif;
+  --font-indie-flower: "Indie Flower", cursive, "Comic Sans MS", sans-serif;
+  --font-satisfy: "Satisfy", cursive, "Comic Sans MS", sans-serif;
+  --font-great-vibes: "Great Vibes", cursive, "Comic Sans MS", sans-serif;
+  --font-sacramento: "Sacramento", cursive, "Comic Sans MS", sans-serif;
+  --font-amatic-sc: "Amatic SC", cursive, "Comic Sans MS", sans-serif;
+  --font-patrick-hand: "Patrick Hand", cursive, "Comic Sans MS", sans-serif;
+  --font-kalam: "Kalam", cursive, "Comic Sans MS", sans-serif;
+  --font-courgette: "Courgette", cursive, "Comic Sans MS", sans-serif;
+  --font-cookie: "Cookie", cursive, "Comic Sans MS", sans-serif;
+  --font-alex-brush: "Alex Brush", cursive, "Comic Sans MS", sans-serif;
+  --font-yellowtail: "Yellowtail", cursive, "Comic Sans MS", sans-serif;
+  --font-allura: "Allura", cursive, "Comic Sans MS", sans-serif;
+  --font-architects-daughter: "Architects Daughter", cursive, "Comic Sans MS", sans-serif;
+  --font-bad-script: "Bad Script", cursive, "Comic Sans MS", sans-serif;
+  --font-berkshire-swash: "Berkshire Swash", cursive, "Comic Sans MS", sans-serif;
+  --font-bilbo: "Bilbo", cursive, "Comic Sans MS", sans-serif;
+  --font-birthstone: "Birthstone", cursive, "Comic Sans MS", sans-serif;
+  --font-bonheur-royale: "Bonheur Royale", cursive, "Comic Sans MS", sans-serif;
+  --font-butterfly-kids: "Butterfly Kids", cursive, "Comic Sans MS", sans-serif;
+  --font-calligraffitti: "Calligraffitti", cursive, "Comic Sans MS", sans-serif;
+  --font-caveat-brush: "Caveat Brush", cursive, "Comic Sans MS", sans-serif;
+  --font-cedarville-cursive: "Cedarville Cursive", cursive, "Comic Sans MS", sans-serif;
+  --font-charm: "Charm", cursive, "Comic Sans MS", sans-serif;
+  --font-charmonman: "Charmonman", cursive, "Comic Sans MS", sans-serif;
+  --font-chilanka: "Chilanka", cursive, "Comic Sans MS", sans-serif;
+  --font-clicker-script: "Clicker Script", cursive, "Comic Sans MS", sans-serif;
+  --font-coming-soon: "Coming Soon", cursive, "Comic Sans MS", sans-serif;
+  --font-covered-by-your-grace: "Covered By Your Grace", cursive, "Comic Sans MS", sans-serif;
+  --font-damion: "Damion", cursive, "Comic Sans MS", sans-serif;
+  --font-dawning-of-a-new-day: "Dawning of a New Day", cursive, "Comic Sans MS", sans-serif;
+  --font-dekko: "Dekko", cursive, "Comic Sans MS", sans-serif;
+  --font-delius: "Delius", cursive, "Comic Sans MS", sans-serif;
+  --font-euphoria-script: "Euphoria Script", cursive, "Comic Sans MS", sans-serif;
+  --font-fondamento: "Fondamento", cursive, "Comic Sans MS", sans-serif;
+  --font-fuzzy-bubbles: "Fuzzy Bubbles", cursive, "Comic Sans MS", sans-serif;
+  --font-gamja-flower: "Gamja Flower", cursive, "Comic Sans MS", sans-serif;
+  --font-gloria-hallelujah: "Gloria Hallelujah", cursive, "Comic Sans MS", sans-serif;
+  --font-gochi-hand: "Gochi Hand", cursive, "Comic Sans MS", sans-serif;
+  --font-grand-hotel: "Grand Hotel", cursive, "Comic Sans MS", sans-serif;
+  --font-handlee: "Handlee", cursive, "Comic Sans MS", sans-serif;
+  --font-homemade-apple: "Homemade Apple", cursive, "Comic Sans MS", sans-serif;
+  --font-italianno: "Italianno", cursive, "Comic Sans MS", sans-serif;
+  --font-jim-nightshade: "Jim Nightshade", cursive, "Comic Sans MS", sans-serif;
+  --font-just-another-hand: "Just Another Hand", cursive, "Comic Sans MS", sans-serif;
+  --font-just-me-again-down-here: "Just Me Again Down Here", cursive, "Comic Sans MS", sans-serif;
+  --font-kaushan-script: "Kaushan Script", cursive, "Comic Sans MS", sans-serif;
+  --font-kristi: "Kristi", cursive, "Comic Sans MS", sans-serif;
+  --font-la-belle-aurore: "La Belle Aurore", cursive, "Comic Sans MS", sans-serif;
+  --font-league-script: "League Script", cursive, "Comic Sans MS", sans-serif;
+  --font-leckerli-one: "Leckerli One", cursive, "Comic Sans MS", sans-serif;
+  --font-loved-by-the-king: "Loved by the King", cursive, "Comic Sans MS", sans-serif;
+  --font-lovers-quarrel: "Lovers Quarrel", cursive, "Comic Sans MS", sans-serif;
+  --font-marck-script: "Marck Script", cursive, "Comic Sans MS", sans-serif;
+  --font-meddon: "Meddon", cursive, "Comic Sans MS", sans-serif;
+  --font-merienda: "Merienda", cursive, "Comic Sans MS", sans-serif;
+  --font-mr-dafoe: "Mr Dafoe", cursive, "Comic Sans MS", sans-serif;
+  --font-mr-de-haviland: "Mr De Haviland", cursive, "Comic Sans MS", sans-serif;
+  --font-mrs-saint-delafield: "Mrs Saint Delafield", cursive, "Comic Sans MS", sans-serif;
+  --font-mrs-sheppards: "Mrs Sheppards", cursive, "Comic Sans MS", sans-serif;
+  --font-nanum-pen-script: "Nanum Pen Script", cursive, "Comic Sans MS", sans-serif;
+  --font-neucha: "Neucha", cursive, "Comic Sans MS", sans-serif;
+  --font-niconne: "Niconne", cursive, "Comic Sans MS", sans-serif;
+  --font-norican: "Norican", cursive, "Comic Sans MS", sans-serif;
+  --font-nothing-you-could-do: "Nothing You Could Do", cursive, "Comic Sans MS", sans-serif;
+  --font-pangolin: "Pangolin", cursive, "Comic Sans MS", sans-serif;
+  --font-parisienne: "Parisienne", cursive, "Comic Sans MS", sans-serif;
+  --font-petit-formal-script: "Petit Formal Script", cursive, "Comic Sans MS", sans-serif;
+  --font-pinyon-script: "Pinyon Script", cursive, "Comic Sans MS", sans-serif;
+  --font-playball: "Playball", cursive, "Comic Sans MS", sans-serif;
+  --font-qwigley: "Qwigley", cursive, "Comic Sans MS", sans-serif;
+  --font-rancho: "Rancho", cursive, "Comic Sans MS", sans-serif;
+  --font-reenie-beanie: "Reenie Beanie", cursive, "Comic Sans MS", sans-serif;
+  --font-rochester: "Rochester", cursive, "Comic Sans MS", sans-serif;
+  --font-rock-salt: "Rock Salt", cursive, "Comic Sans MS", sans-serif;
+  --font-rouge-script: "Rouge Script", cursive, "Comic Sans MS", sans-serif;
+  --font-ruge-boogie: "Ruge Boogie", cursive, "Comic Sans MS", sans-serif;
+  --font-ruthie: "Ruthie", cursive, "Comic Sans MS", sans-serif;
+  --font-schoolbell: "Schoolbell", cursive, "Comic Sans MS", sans-serif;
+  --font-seaweed-script: "Seaweed Script", cursive, "Comic Sans MS", sans-serif;
+  --font-short-stack: "Short Stack", cursive, "Comic Sans MS", sans-serif;
+  --font-single-day: "Single Day", cursive, "Comic Sans MS", sans-serif;
+  --font-sofia: "Sofia", cursive, "Comic Sans MS", sans-serif;
+  --font-sriracha: "Sriracha", cursive, "Comic Sans MS", sans-serif;
+  --font-style-script: "Style Script", cursive, "Comic Sans MS", sans-serif;
+  --font-sue-ellen-francisco: "Sue Ellen Francisco", cursive, "Comic Sans MS", sans-serif;
+  --font-sunshiney: "Sunshiney", cursive, "Comic Sans MS", sans-serif;
+  --font-swanky-and-moo-moo: "Swanky and Moo Moo", cursive, "Comic Sans MS", sans-serif;
+  --font-tangerine: "Tangerine", cursive, "Comic Sans MS", sans-serif;
+  --font-the-girl-next-door: "The Girl Next Door", cursive, "Comic Sans MS", sans-serif;
+  --font-waiting-for-the-sunrise: "Waiting for the Sunrise", cursive, "Comic Sans MS", sans-serif;
+  --font-walter-turncoat: "Walter Turncoat", cursive, "Comic Sans MS", sans-serif;
+  --font-windsong: "WindSong", cursive, "Comic Sans MS", sans-serif;
+  --font-yesteryear: "Yesteryear", cursive, "Comic Sans MS", sans-serif;
+  --font-zeyada: "Zeyada", cursive, "Comic Sans MS", sans-serif;
+  --font-windsong-script: "WindSong Script", cursive, "Comic Sans MS", sans-serif;
+  --font-yesteryear-script: "Yesteryear Script", cursive, "Comic Sans MS", sans-serif;
+  --font-zeyada-script: "Zeyada Script", cursive, "Comic Sans MS", sans-serif;
+  --font-afacad: "Afacad", cursive, "Comic Sans MS", sans-serif;
+  --font-afacad-flux: "Afacad Flux", cursive, "Comic Sans MS", sans-serif;
+  --font-agbalumo: "Agbalumo", cursive, "Comic Sans MS", sans-serif;
+  --font-akaya-kanadaka: "Akaya Kanadaka", cursive, "Comic Sans MS", sans-serif;
+  --font-akaya-telivigala: "Akaya Telivigala", cursive, "Comic Sans MS", sans-serif;
+  --font-akronim: "Akronim", cursive, "Comic Sans MS", sans-serif;
+  --font-aladin: "Aladin", cursive, "Comic Sans MS", sans-serif;
+  --font-alata-script: "Alata Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alatsi-script: "Alatsi Script", cursive, "Comic Sans MS", sans-serif;
+  --font-aldrich-script: "Aldrich Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alef-script: "Alef Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alegreya-script: "Alegreya Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alexandria: "Alexandria", cursive, "Comic Sans MS", sans-serif;
+  --font-alfa-script: "Alfa Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alice-script: "Alice Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alike-script: "Alike Script", cursive, "Comic Sans MS", sans-serif;
+  --font-alkalami: "Alkalami", cursive, "Comic Sans MS", sans-serif;
+  --font-alkatra: "Alkatra", cursive, "Comic Sans MS", sans-serif;
+  --font-allan: "Allan", cursive, "Comic Sans MS", sans-serif;
+  --font-allerta-script: "Allerta Script", cursive, "Comic Sans MS", sans-serif;
+  --font-allerta-stencil: "Allerta Stencil", cursive, "Comic Sans MS", sans-serif;
+  --font-allison: "Allison", cursive, "Comic Sans MS", sans-serif;
+  --font-allura-script: "Allura Script", cursive, "Comic Sans MS", sans-serif;
+  --font-almendra-script: "Almendra Script", cursive, "Comic Sans MS", sans-serif;
+  --font-aloevera: "Aloevera", cursive, "Comic Sans MS", sans-serif;
+  --font-alpine: "Alpine", cursive, "Comic Sans MS", sans-serif;
+  --font-amaranth-script: "Amaranth Script", cursive, "Comic Sans MS", sans-serif;
+  --font-amatic-script: "Amatic Script", cursive, "Comic Sans MS", sans-serif;
+  --font-amethysta-script: "Amethysta Script", cursive, "Comic Sans MS", sans-serif;
+  --font-amiko-script: "Amiko Script", cursive, "Comic Sans MS", sans-serif;
+  --font-amiri-script: "Amiri Script", cursive, "Comic Sans MS", sans-serif;
+  --font-amita-script: "Amita Script", cursive, "Comic Sans MS", sans-serif;
+  --font-anaheim-script: "Anaheim Script", cursive, "Comic Sans MS", sans-serif;
+  --font-andada-script: "Andada Script", cursive, "Comic Sans MS", sans-serif;
+  --font-andika-script: "Andika Script", cursive, "Comic Sans MS", sans-serif;
+  --font-angkor-script: "Angkor Script", cursive, "Comic Sans MS", sans-serif;
+  --font-annie-script: "Annie Script", cursive, "Comic Sans MS", sans-serif;
+  --font-anonymous-script: "Anonymous Script", cursive, "Comic Sans MS", sans-serif;
+  --font-antic-script: "Antic Script", cursive, "Comic Sans MS", sans-serif;
+  --font-anton-script: "Anton Script", cursive, "Comic Sans MS", sans-serif;
+  --font-anybody-script: "Anybody Script", cursive, "Comic Sans MS", sans-serif;
+  --font-aoboshi-script: "Aoboshi Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arapey-script: "Arapey Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arbutus-script: "Arbutus Script", cursive, "Comic Sans MS", sans-serif;
+  --font-architects-script: "Architects Script", cursive, "Comic Sans MS", sans-serif;
+  --font-archivo-script: "Archivo Script", cursive, "Comic Sans MS", sans-serif;
+  --font-aref-script: "Aref Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arima-script: "Arima Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arimo-script: "Arimo Script", cursive, "Comic Sans MS", sans-serif;
+  --font-armata-script: "Armata Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arsenal-script: "Arsenal Script", cursive, "Comic Sans MS", sans-serif;
+  --font-artifika-script: "Artifika Script", cursive, "Comic Sans MS", sans-serif;
+  --font-arvo-script: "Arvo Script", cursive, "Comic Sans MS", sans-serif;
+
+  /* Monospace (968-1000) */
+  --font-jetbrains-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-fira-code: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-source-code-pro: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-ibm-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-roboto-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-space-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-inconsolata: "Inconsolata", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-ubuntu-mono: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-overpass-mono: "Overpass Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-cutive-mono: "Cutive Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-anonymous-pro: "Anonymous Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-azeret-mono: "Azeret Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-b612-mono: "B612 Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-courier-prime: "Courier Prime", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-dm-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-fira-mono: "Fira Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-fragment-mono: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-geist-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-intel-one-mono: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-lekton: "Lekton", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-liberation-mono: "Liberation Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-martian-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-nanum-gothic-coding: "Nanum Gothic Coding", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-nova-mono: "Nova Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-oxygen-mono: "Oxygen Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-pt-mono: "PT Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-red-hat-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-share-tech-mono: "Share Tech Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sometype-mono: "Sometype Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-spline-sans-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-syne-mono: "Syne Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-victor-mono: "Victor Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-xanh-mono: "Xanh Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+}
+
+/* Sans-Serif */
+.font-inter { font-family: var(--font-inter); }
+.font-roboto { font-family: var(--font-roboto); }
+.font-open-sans { font-family: var(--font-open-sans); }
+.font-lato { font-family: var(--font-lato); }
+.font-montserrat { font-family: var(--font-montserrat); }
+.font-poppins { font-family: var(--font-poppins); }
+.font-source-sans-3 { font-family: var(--font-source-sans-3); }
+.font-nunito { font-family: var(--font-nunito); }
+.font-nunito-sans { font-family: var(--font-nunito-sans); }
+.font-raleway { font-family: var(--font-raleway); }
+.font-work-sans { font-family: var(--font-work-sans); }
+.font-dm-sans { font-family: var(--font-dm-sans); }
+.font-plus-jakarta-sans { font-family: var(--font-plus-jakarta-sans); }
+.font-manrope { font-family: var(--font-manrope); }
+.font-rubik { font-family: var(--font-rubik); }
+.font-ubuntu { font-family: var(--font-ubuntu); }
+.font-noto-sans { font-family: var(--font-noto-sans); }
+.font-pt-sans { font-family: var(--font-pt-sans); }
+.font-oswald { font-family: var(--font-oswald); }
+.font-barlow { font-family: var(--font-barlow); }
+.font-barlow-condensed { font-family: var(--font-barlow-condensed); }
+.font-mukta { font-family: var(--font-mukta); }
+.font-fira-sans { font-family: var(--font-fira-sans); }
+.font-quicksand { font-family: var(--font-quicksand); }
+.font-karla { font-family: var(--font-karla); }
+.font-josefin-sans { font-family: var(--font-josefin-sans); }
+.font-cabin { font-family: var(--font-cabin); }
+.font-archivo { font-family: var(--font-archivo); }
+.font-archivo-narrow { font-family: var(--font-archivo-narrow); }
+.font-hind { font-family: var(--font-hind); }
+.font-titillium-web { font-family: var(--font-titillium-web); }
+.font-maven-pro { font-family: var(--font-maven-pro); }
+.font-exo-2 { font-family: var(--font-exo-2); }
+.font-assistant { font-family: var(--font-assistant); }
+.font-figtree { font-family: var(--font-figtree); }
+.font-heebo { font-family: var(--font-heebo); }
+.font-ibm-plex-sans { font-family: var(--font-ibm-plex-sans); }
+.font-mulish { font-family: var(--font-mulish); }
+.font-kanit { font-family: var(--font-kanit); }
+.font-inria-sans { font-family: var(--font-inria-sans); }
+.font-sora { font-family: var(--font-sora); }
+.font-outfit { font-family: var(--font-outfit); }
+.font-urbanist { font-family: var(--font-urbanist); }
+.font-lexend { font-family: var(--font-lexend); }
+.font-lexend-deca { font-family: var(--font-lexend-deca); }
+.font-lexend-exa { font-family: var(--font-lexend-exa); }
+.font-lexend-giga { font-family: var(--font-lexend-giga); }
+.font-lexend-mega { font-family: var(--font-lexend-mega); }
+.font-lexend-peta { font-family: var(--font-lexend-peta); }
+.font-lexend-tera { font-family: var(--font-lexend-tera); }
+.font-lexend-zetta { font-family: var(--font-lexend-zetta); }
+.font-public-sans { font-family: var(--font-public-sans); }
+.font-red-hat-display { font-family: var(--font-red-hat-display); }
+.font-red-hat-text { font-family: var(--font-red-hat-text); }
+.font-epilogue { font-family: var(--font-epilogue); }
+.font-albert-sans { font-family: var(--font-albert-sans); }
+.font-be-vietnam-pro { font-family: var(--font-be-vietnam-pro); }
+.font-readex-pro { font-family: var(--font-readex-pro); }
+.font-onest { font-family: var(--font-onest); }
+.font-geist { font-family: var(--font-geist); }
+.font-instrument-sans { font-family: var(--font-instrument-sans); }
+.font-hanken-grotesk { font-family: var(--font-hanken-grotesk); }
+.font-schibsted-grotesk { font-family: var(--font-schibsted-grotesk); }
+.font-bricolage-grotesque { font-family: var(--font-bricolage-grotesque); }
+.font-familjen-grotesk { font-family: var(--font-familjen-grotesk); }
+.font-host-grotesk { font-family: var(--font-host-grotesk); }
+.font-rethink-sans { font-family: var(--font-rethink-sans); }
+.font-wix-madefor-display { font-family: var(--font-wix-madefor-display); }
+.font-wix-madefor-text { font-family: var(--font-wix-madefor-text); }
+.font-mona-sans { font-family: var(--font-mona-sans); }
+.font-hubot-sans { font-family: var(--font-hubot-sans); }
+.font-funnel-sans { font-family: var(--font-funnel-sans); }
+.font-tasa-orbiter { font-family: var(--font-tasa-orbiter); }
+.font-kumbh-sans { font-family: var(--font-kumbh-sans); }
+.font-jost { font-family: var(--font-jost); }
+.font-sen { font-family: var(--font-sen); }
+.font-varela-round { font-family: var(--font-varela-round); }
+.font-varela { font-family: var(--font-varela); }
+.font-questrial { font-family: var(--font-questrial); }
+.font-asap { font-family: var(--font-asap); }
+.font-asap-condensed { font-family: var(--font-asap-condensed); }
+.font-signika { font-family: var(--font-signika); }
+.font-signika-negative { font-family: var(--font-signika-negative); }
+.font-catamaran { font-family: var(--font-catamaran); }
+.font-cairo { font-family: var(--font-cairo); }
+.font-tajawal { font-family: var(--font-tajawal); }
+.font-almarai { font-family: var(--font-almarai); }
+.font-prompt { font-family: var(--font-prompt); }
+.font-sarabun { font-family: var(--font-sarabun); }
+.font-mitr { font-family: var(--font-mitr); }
+.font-chakra-petch { font-family: var(--font-chakra-petch); }
+.font-rajdhani { font-family: var(--font-rajdhani); }
+.font-teko { font-family: var(--font-teko); }
+.font-saira { font-family: var(--font-saira); }
+.font-saira-condensed { font-family: var(--font-saira-condensed); }
+.font-saira-semi-condensed { font-family: var(--font-saira-semi-condensed); }
+.font-saira-extra-condensed { font-family: var(--font-saira-extra-condensed); }
+.font-barlow-semi-condensed { font-family: var(--font-barlow-semi-condensed); }
+.font-encode-sans { font-family: var(--font-encode-sans); }
+.font-encode-sans-condensed { font-family: var(--font-encode-sans-condensed); }
+.font-encode-sans-semi-condensed { font-family: var(--font-encode-sans-semi-condensed); }
+.font-encode-sans-expanded { font-family: var(--font-encode-sans-expanded); }
+.font-fira-sans-condensed { font-family: var(--font-fira-sans-condensed); }
+.font-fira-sans-extra-condensed { font-family: var(--font-fira-sans-extra-condensed); }
+.font-pt-sans-narrow { font-family: var(--font-pt-sans-narrow); }
+.font-pt-sans-caption { font-family: var(--font-pt-sans-caption); }
+.font-ubuntu-condensed { font-family: var(--font-ubuntu-condensed); }
+.font-roboto-condensed { font-family: var(--font-roboto-condensed); }
+.font-open-sans-condensed { font-family: var(--font-open-sans-condensed); }
+.font-yanone-kaffeesatz { font-family: var(--font-yanone-kaffeesatz); }
+.font-golos-text { font-family: var(--font-golos-text); }
+.font-geologica { font-family: var(--font-geologica); }
+.font-blinker { font-family: var(--font-blinker); }
+.font-mooli { font-family: var(--font-mooli); }
+.font-pixelify-sans { font-family: var(--font-pixelify-sans); }
+.font-teachers { font-family: var(--font-teachers); }
+.font-reddit-sans { font-family: var(--font-reddit-sans); }
+.font-moderustic { font-family: var(--font-moderustic); }
+.font-anek-latin { font-family: var(--font-anek-latin); }
+.font-anek-devanagari { font-family: var(--font-anek-devanagari); }
+.font-anek-bangla { 
